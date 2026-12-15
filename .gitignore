@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.log
+*.bad
+*.dsc
+# Keep the real dataset out of git if your course/licence requires it:
+# data/raw/WA_Fn-UseC_-HR-Employee-Attrition.csv

@@ -1,0 +1,1471 @@
+employee_number,age,gender,marital_status,department,job_role,job_level,business_travel,over_time,monthly_income,years_at_company,years_since_last_promotion,total_working_years,job_satisfaction,work_life_balance,performance_rating,attrition_flag,age_band,tenure_band,salary_band,is_salary_outlier,tenure_missing
+1,40,Male,Married,Research & Development,Manufacturing Director,4,Travel_Frequently,No,19999.0,7.0,1,20,4,4,4,0,36-45,5-9 yrs,14K+,0,0
+2,40,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,9208.0,10.0,0,14,2,4,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+3,42,Female,Married,Research & Development,Healthcare Representative,3,Travel_Frequently,No,9565.0,16.0,0,17,1,4,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+4,43,Female,Married,Sales,Sales Executive,2,Travel_Frequently,Yes,3656.0,4.0,2,21,4,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+5,35,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,4711.0,3.0,3,15,2,4,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+6,24,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2467.0,3.0,0,4,1,3,3,1,18-25,2-4 yrs,Under 3K,0,0
+7,37,Male,Divorced,Sales,Manager,3,Travel_Rarely,Yes,8585.0,2.0,1,12,2,2,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+8,29,Male,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,4664.0,4.0,4,10,4,3,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+9,25,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,5137.0,3.0,3,3,3,3,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+10,45,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,3462.0,13.0,0,23,2,2,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+11,38,Female,Divorced,Research & Development,Research Scientist,1,Travel_Frequently,No,2684.0,10.0,1,13,1,4,3,0,36-45,10-19 yrs,Under 3K,0,0
+12,35,Male,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2631.0,4.0,0,6,2,1,3,0,26-35,2-4 yrs,Under 3K,0,0
+13,38,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4781.0,8.0,2,8,3,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+14,47,Female,Married,Sales,Sales Representative,1,Travel_Rarely,No,2936.0,0.0,0,19,3,2,3,0,46-55,0-1 yrs,Under 3K,0,0
+15,34,Female,Single,Human Resources,Human Resources,3,Travel_Rarely,No,8383.0,5.0,1,9,3,1,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+16,38,Female,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,No,9402.0,2.0,2,9,4,4,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+17,46,Female,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,No,10082.0,3.0,1,17,2,2,3,0,46-55,2-4 yrs,9K-13.9K,0,0
+18,19,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2955.0,0.0,0,0,2,4,3,0,18-25,0-1 yrs,Under 3K,0,0
+19,38,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,13425.0,4.0,3,18,2,2,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+20,37,Male,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,No,18010.0,7.0,0,17,2,4,3,0,36-45,5-9 yrs,14K+,0,0
+21,30,Female,Married,Sales,Sales Executive,1,Travel_Rarely,No,2924.0,7.0,1,7,2,1,3,0,26-35,5-9 yrs,Under 3K,0,0
+22,41,Male,Married,Sales,Manager,3,Travel_Rarely,Yes,8785.0,0.0,0,16,4,2,3,0,36-45,0-1 yrs,6K-8.9K,0,0
+23,26,Male,Divorced,Research & Development,Manufacturing Director,1,Travel_Rarely,Yes,2823.0,7.0,1,7,4,1,3,1,26-35,5-9 yrs,Under 3K,0,0
+24,44,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,5678.0,4.0,2,8,4,2,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+25,37,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,10548.0,6.0,1,6,3,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+26,48,Male,Divorced,Research & Development,Manufacturing Director,4,Travel_Rarely,No,15784.0,0.0,0,17,3,4,3,0,46-55,0-1 yrs,14K+,0,0
+27,40,Male,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,5190.0,5.0,1,7,1,4,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+28,33,Male,Married,Research & Development,Research Scientist,3,Travel_Rarely,Yes,10751.0,7.0,5,9,4,3,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+29,31,Female,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,9723.0,6.0,1,12,3,4,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+30,36,Female,Single,Sales,Sales Executive,4,Travel_Rarely,No,13798.0,7.0,0,11,3,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+31,38,Male,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,No,4012.0,2.0,1,13,3,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+32,19,Male,Married,Research & Development,Research Scientist,1,Non-Travel,No,3312.0,0.0,0,0,4,2,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+33,30,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3742.0,9.0,1,9,2,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+34,22,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2154.0,3.0,0,3,4,2,3,1,18-25,2-4 yrs,Under 3K,0,0
+35,41,Female,Divorced,Research & Development,Healthcare Representative,3,Travel_Rarely,No,10593.0,3.0,3,7,4,3,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+36,34,Male,Married,Research & Development,Research Scientist,2,Non-Travel,No,5705.0,8.0,3,8,2,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+37,38,Male,Married,Research & Development,Manufacturing Director,2,Travel_Rarely,No,4643.0,15.0,0,15,4,2,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+38,39,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2602.0,5.0,0,9,2,1,3,0,36-45,5-9 yrs,Under 3K,0,0
+39,50,Male,Single,Sales,Sales Executive,3,Travel_Frequently,No,5297.0,12.0,3,24,1,1,3,0,46-55,10-19 yrs,3K-5.9K,0,0
+40,48,Male,Single,Research & Development,Research Director,5,Travel_Rarely,No,17156.0,5.0,0,26,3,4,3,0,46-55,5-9 yrs,14K+,0,0
+41,26,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,5309.0,6.0,0,6,3,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+42,33,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,12447.0,9.0,0,9,4,4,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+43,35,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,10452.0,9.0,1,14,2,1,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+44,31,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2304.0,10.0,0,10,1,4,3,0,26-35,10-19 yrs,Under 3K,0,0
+45,39,Female,Married,Sales,Sales Representative,1,Travel_Frequently,No,3176.0,4.0,2,16,4,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+46,44,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,5264.0,5.0,0,9,4,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+47,26,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2461.0,6.0,1,6,3,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+48,34,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,7741.0,9.0,2,9,3,1,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+49,45,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4715.0,14.0,2,14,4,4,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+50,31,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2683.0,6.0,1,7,4,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+51,42,Female,Single,Sales,Manager,4,Travel_Rarely,Yes,12233.0,16.0,4,23,2,2,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+52,43,Male,Married,Sales,Sales Executive,4,Travel_Rarely,Yes,19999.0,6.0,1,19,3,3,4,0,36-45,5-9 yrs,14K+,0,0
+53,40,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,8261.0,11.0,0,17,3,4,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+54,21,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2749.0,1.0,0,2,3,2,3,0,18-25,0-1 yrs,Under 3K,0,0
+55,42,Male,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,6372.0,17.0,3,22,2,1,4,0,36-45,10-19 yrs,6K-8.9K,0,0
+56,44,Female,Single,Research & Development,Laboratory Technician,2,Travel_Rarely,No,6076.0,9.0,3,15,4,4,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+57,40,Female,Married,Sales,Sales Executive,3,Travel_Rarely,Yes,10709.0,1.0,1,15,2,3,3,1,36-45,0-1 yrs,9K-13.9K,0,0
+58,42,Female,Single,Research & Development,Manager,4,Travel_Rarely,No,15721.0,4.0,1,16,3,2,3,0,36-45,2-4 yrs,14K+,0,0
+59,34,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,Yes,5885.0,6.0,0,6,2,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+60,34,Male,Married,Research & Development,Healthcare Representative,2,Travel_Frequently,No,5250.0,8.0,3,10,1,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+61,52,Female,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,No,4124.0,4.0,0,21,1,2,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+62,36,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2461.0,3.0,0,11,1,1,3,1,36-45,2-4 yrs,Under 3K,0,0
+63,50,Female,Single,Research & Development,Manufacturing Director,3,Travel_Frequently,No,10790.0,0.0,0,23,4,2,3,0,46-55,0-1 yrs,9K-13.9K,0,0
+64,25,Female,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4641.0,2.0,0,2,1,4,4,1,18-25,2-4 yrs,3K-5.9K,0,0
+65,25,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2396.0,4.0,0,4,3,4,3,0,18-25,2-4 yrs,Under 3K,0,0
+66,36,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,5181.0,4.0,0,6,3,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+67,30,Male,Single,Sales,Sales Representative,1,Travel_Rarely,Yes,3582.0,0.0,0,4,2,1,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+68,39,Male,Married,Research & Development,Research Director,4,Travel_Rarely,Yes,15524.0,1.0,1,14,2,2,4,0,36-45,0-1 yrs,14K+,0,0
+69,25,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,5382.0,4.0,2,4,4,3,4,0,18-25,2-4 yrs,3K-5.9K,0,0
+70,57,Male,Divorced,Research & Development,Manufacturing Director,4,Travel_Rarely,No,16202.0,1.0,0,12,4,3,3,0,56+,0-1 yrs,14K+,0,0
+71,45,Male,Married,Research & Development,Manager,4,Non-Travel,Yes,15108.0,3.0,3,11,3,1,3,0,36-45,2-4 yrs,14K+,0,0
+72,38,Female,Married,Sales,Sales Executive,3,Travel_Rarely,No,7479.0,12.0,0,12,4,3,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+73,35,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,3541.0,7.0,0,7,3,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+74,31,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,3582.0,6.0,1,6,3,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+75,48,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,7524.0,8.0,0,29,1,1,3,0,46-55,5-9 yrs,6K-8.9K,0,0
+76,35,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,7854.0,2.0,1,5,3,2,3,1,26-35,2-4 yrs,6K-8.9K,0,0
+77,33,Male,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,No,9683.0,8.0,0,8,2,2,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+78,21,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,5437.0,2.0,1,2,1,3,3,0,18-25,2-4 yrs,3K-5.9K,1,0
+79,32,Female,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2876.0,6.0,0,7,1,1,3,0,26-35,5-9 yrs,Under 3K,0,0
+80,31,Male,Married,Research & Development,Laboratory Technician,1,Non-Travel,Yes,3321.0,1.0,1,4,1,2,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+81,38,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3010.0,6.0,0,6,2,3,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+82,29,Male,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,4454.0,7.0,0,7,2,2,4,1,26-35,5-9 yrs,3K-5.9K,0,0
+83,41,Female,Single,Research & Development,Manager,4,Travel_Frequently,No,13391.0,4.0,4,20,2,2,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+84,36,Female,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,4375.0,14.0,0,14,2,1,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+85,26,Male,Single,Research & Development,Laboratory Technician,1,Travel_Frequently,No,4439.0,4.0,2,7,3,4,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+86,36,Female,Married,Research & Development,Manufacturing Director,3,Travel_Frequently,No,10172.0,9.0,0,9,1,3,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+87,45,Female,Divorced,Research & Development,Healthcare Representative,2,Travel_Rarely,No,4854.0,1.0,1,22,1,4,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+88,36,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,5031.0,5.0,0,13,4,1,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+89,38,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3512.0,6.0,0,14,1,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+90,26,Female,Married,Sales,Sales Executive,2,Travel_Frequently,No,3660.0,0.0,0,2,1,1,4,1,26-35,0-1 yrs,3K-5.9K,0,0
+91,36,Female,Married,Sales,Sales Executive,3,Travel_Rarely,Yes,11110.0,2.0,1,9,2,3,4,0,36-45,2-4 yrs,9K-13.9K,0,0
+92,30,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,4186.0,10.0,1,10,1,4,3,0,26-35,10-19 yrs,3K-5.9K,0,0
+93,38,Male,Married,Research & Development,Manager,4,Travel_Rarely,No,10215.0,5.0,1,16,1,1,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+94,33,Male,Married,Sales,Sales Representative,2,Travel_Rarely,No,5576.0,9.0,0,9,2,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+95,28,Male,Divorced,Sales,Sales Executive,2,Non-Travel,Yes,3710.0,2.0,0,4,1,4,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+96,29,Female,Married,Sales,Sales Representative,1,Travel_Rarely,No,3080.0,0.0,0,6,2,4,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+97,57,Female,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,No,16004.0,1.0,1,30,4,4,3,0,56+,0-1 yrs,14K+,0,0
+98,25,Female,Divorced,Sales,Sales Representative,1,Travel_Rarely,No,2672.0,3.0,0,3,2,3,3,0,18-25,2-4 yrs,Under 3K,0,0
+99,42,Female,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,6788.0,0.0,0,13,2,2,3,0,36-45,0-1 yrs,6K-8.9K,0,0
+100,34,Female,Single,Sales,Manager,3,Travel_Rarely,No,9426.0,11.0,11,13,2,4,4,0,26-35,10-19 yrs,9K-13.9K,0,0
+101,36,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,4865.0,5.0,0,17,1,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+102,42,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,1874.0,1.0,1,7,3,4,4,0,36-45,0-1 yrs,Under 3K,0,0
+103,43,Male,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,5363.0,10.0,0,12,2,3,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+104,42,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2945.0,5.0,2,22,4,3,3,1,36-45,5-9 yrs,Under 3K,0,0
+105,28,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,4793.0,5.0,1,6,3,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+106,39,Male,Single,Research & Development,Laboratory Technician,1,Travel_Frequently,No,4391.0,4.0,1,15,3,4,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+107,39,Female,Single,Sales,Sales Representative,2,Travel_Rarely,No,5403.0,2.0,2,11,2,4,3,1,36-45,2-4 yrs,3K-5.9K,0,0
+108,42,Female,Divorced,Research & Development,Research Director,5,Travel_Rarely,Yes,17211.0,6.0,6,18,4,1,3,0,36-45,5-9 yrs,14K+,0,0
+109,41,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,10950.0,4.0,0,18,3,2,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+110,46,Male,Married,Sales,Sales Executive,4,Travel_Rarely,No,12404.0,4.0,0,9,2,4,4,0,46-55,2-4 yrs,9K-13.9K,0,0
+111,50,Male,Single,Research & Development,Healthcare Representative,4,Travel_Frequently,No,14787.0,2.0,2,17,3,4,3,0,46-55,2-4 yrs,14K+,0,0
+112,33,Male,Married,Research & Development,Healthcare Representative,1,Travel_Rarely,No,2539.0,4.0,2,14,4,4,3,0,26-35,2-4 yrs,Under 3K,0,0
+113,31,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2982.0,8.0,1,10,2,1,3,0,26-35,5-9 yrs,Under 3K,0,0
+114,42,Male,Single,Research & Development,Laboratory Technician,2,Travel_Frequently,No,6148.0,5.0,5,23,4,4,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+115,40,Female,Single,Sales,Manager,5,Non-Travel,No,15036.0,3.0,1,18,1,1,3,0,36-45,2-4 yrs,14K+,0,0
+116,28,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,5013.0,9.0,2,9,4,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+117,49,Female,Married,Sales,Sales Executive,1,Travel_Rarely,Yes,2738.0,6.0,0,23,3,4,3,1,46-55,5-9 yrs,Under 3K,0,0
+118,28,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,4435.0,1.0,1,6,1,1,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+119,37,Male,Divorced,Research & Development,Healthcare Representative,4,Travel_Rarely,No,15910.0,9.0,1,13,1,1,3,0,36-45,5-9 yrs,14K+,0,0
+120,33,Male,Single,Research & Development,Manufacturing Director,2,Travel_Frequently,Yes,4381.0,2.0,2,11,2,1,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+121,35,Female,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,8202.0,2.0,2,12,1,2,4,0,26-35,2-4 yrs,6K-8.9K,0,0
+122,28,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2889.0,2.0,1,9,3,4,3,1,26-35,2-4 yrs,Under 3K,0,0
+123,33,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2628.0,8.0,4,14,3,1,3,0,26-35,5-9 yrs,Under 3K,0,0
+124,46,Male,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,No,16658.0,5.0,0,17,2,4,3,0,46-55,5-9 yrs,14K+,1,0
+125,33,Male,Single,Research & Development,Research Scientist,1,Travel_Frequently,No,2965.0,0.0,0,8,3,2,4,0,26-35,0-1 yrs,Under 3K,0,0
+126,43,Female,Single,Sales,Manager,4,Travel_Rarely,No,12069.0,3.0,3,13,2,1,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+127,31,Female,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1792.0,4.0,1,4,4,2,3,0,26-35,2-4 yrs,Under 3K,0,0
+128,38,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3082.0,2.0,2,18,1,4,3,1,36-45,2-4 yrs,3K-5.9K,0,0
+129,48,Male,Divorced,Research & Development,Research Scientist,3,Travel_Rarely,No,10370.0,4.0,3,14,1,4,3,0,46-55,2-4 yrs,9K-13.9K,0,0
+130,37,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,7714.0,12.0,8,12,4,4,4,0,36-45,10-19 yrs,6K-8.9K,0,0
+131,49,Male,Married,Research & Development,Research Director,3,Travel_Rarely,No,8544.0,9.0,2,16,2,4,3,0,46-55,5-9 yrs,6K-8.9K,0,0
+132,41,Female,Married,Research & Development,Research Director,5,Non-Travel,No,16428.0,0.0,0,9,2,3,3,0,36-45,0-1 yrs,14K+,0,0
+133,43,Male,Married,Sales,Manager,5,Travel_Rarely,No,19999.0,3.0,0,8,3,1,3,0,36-45,2-4 yrs,14K+,0,0
+134,52,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2989.0,2.0,2,33,4,4,3,1,46-55,2-4 yrs,Under 3K,0,0
+135,42,Male,Single,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2935.0,2.0,0,14,4,3,3,0,36-45,2-4 yrs,Under 3K,0,0
+136,35,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3472.0,2.0,2,8,3,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+137,46,Male,Divorced,Sales,Sales Executive,3,Travel_Rarely,Yes,11243.0,1.0,0,11,2,3,3,1,46-55,0-1 yrs,9K-13.9K,0,0
+138,40,Male,Married,Sales,Manager,4,Travel_Rarely,No,17058.0,2.0,0,21,2,3,3,0,36-45,2-4 yrs,14K+,0,0
+139,31,Male,Married,Sales,Sales Representative,1,Travel_Rarely,No,1823.0,3.0,1,9,1,1,3,1,26-35,2-4 yrs,Under 3K,0,0
+140,38,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4318.0,6.0,2,14,3,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+141,37,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3387.0,6.0,0,6,2,2,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+142,23,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,6643.0,1.0,1,1,4,2,4,0,18-25,0-1 yrs,6K-8.9K,0,0
+143,29,Male,Divorced,Research & Development,Healthcare Representative,2,Travel_Rarely,No,7034.0,4.0,2,4,2,3,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+144,37,Female,Divorced,Sales,Sales Executive,2,Non-Travel,No,3415.0,4.0,2,15,2,4,4,1,36-45,2-4 yrs,3K-5.9K,0,0
+145,44,Female,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,No,6389.0,4.0,0,13,3,1,4,0,36-45,2-4 yrs,6K-8.9K,0,0
+146,33,Male,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,7499.0,6.0,2,6,2,2,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+147,31,Female,Divorced,Sales,Sales Representative,1,Travel_Frequently,No,2712.0,5.0,5,5,3,2,3,0,26-35,5-9 yrs,Under 3K,0,0
+148,22,Male,Divorced,Research & Development,Laboratory Technician,2,Travel_Frequently,No,4630.0,2.0,2,2,2,4,3,1,18-25,2-4 yrs,3K-5.9K,0,0
+149,38,Male,Single,Sales,Sales Executive,3,Travel_Rarely,Yes,9241.0,8.0,2,10,4,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+150,39,Female,Single,Sales,Sales Executive,2,Non-Travel,No,6646.0,17.0,6,20,1,3,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+151,30,Female,Married,Sales,Sales Executive,2,Non-Travel,Yes,3940.0,9.0,0,9,2,1,3,1,26-35,5-9 yrs,3K-5.9K,0,0
+152,40,Female,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,10245.0,11.0,5,11,2,3,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+153,41,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,5362.0,16.0,2,18,3,2,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+154,38,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,5112.0,12.0,0,12,3,4,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+155,38,Female,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3610.0,5.0,0,8,4,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+156,31,Male,Married,Sales,Sales Representative,1,Travel_Rarely,No,1939.0,1.0,1,7,1,2,3,1,26-35,0-1 yrs,Under 3K,0,0
+157,30,Male,Single,Research & Development,Healthcare Representative,1,Travel_Rarely,No,3005.0,11.0,0,11,4,2,3,0,26-35,10-19 yrs,3K-5.9K,0,0
+158,50,Female,Single,Sales,Sales Executive,2,Travel_Rarely,No,7499.0,4.0,1,20,1,1,3,0,46-55,2-4 yrs,6K-8.9K,0,0
+159,39,Female,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,6946.0,1.0,1,9,4,2,3,0,36-45,0-1 yrs,6K-8.9K,0,0
+160,37,Female,Married,Sales,Sales Representative,2,Travel_Rarely,Yes,6277.0,5.0,0,7,4,1,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+161,38,Male,Divorced,Research & Development,Manufacturing Director,2,Travel_Frequently,No,5199.0,1.0,1,16,1,2,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+162,28,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2398.0,6.0,2,6,3,1,3,1,26-35,5-9 yrs,Under 3K,0,0
+163,39,Female,Married,Research & Development,Research Director,5,Travel_Rarely,No,19999.0,5.0,0,14,1,2,3,0,36-45,5-9 yrs,14K+,0,0
+164,38,Female,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,4910.0,9.0,0,18,4,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+165,41,Male,Married,Research & Development,Healthcare Representative,4,Travel_Frequently,No,10492.0,1.0,1,8,1,4,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+166,34,Male,Divorced,Research & Development,Research Scientist,2,Non-Travel,No,3430.0,5.0,0,11,3,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+167,35,Female,Married,Sales,Sales Executive,2,Travel_Frequently,No,7093.0,16.0,4,16,4,1,3,0,26-35,10-19 yrs,6K-8.9K,0,0
+168,42,Male,Single,Research & Development,Research Director,5,Travel_Rarely,Yes,19459.0,1.0,1,20,3,1,3,0,36-45,0-1 yrs,14K+,0,0
+169,33,Male,Married,Sales,Manager,4,Travel_Frequently,No,13638.0,6.0,0,6,2,3,4,0,26-35,5-9 yrs,9K-13.9K,0,0
+170,30,Female,Married,Sales,Sales Representative,2,Travel_Frequently,Yes,5502.0,3.0,2,3,1,3,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+171,39,Male,Divorced,Sales,Sales Representative,2,Travel_Frequently,No,6107.0,9.0,3,9,2,3,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+172,44,Male,Divorced,Research & Development,Research Director,5,Travel_Rarely,No,19999.0,2.0,2,19,2,1,3,0,36-45,2-4 yrs,14K+,0,0
+173,33,Male,Married,Human Resources,Human Resources,2,Travel_Rarely,Yes,5191.0,7.0,0,7,2,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+174,20,Female,Married,Research & Development,Laboratory Technician,1,Non-Travel,No,3083.0,1.0,0,1,3,2,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+175,41,Female,Single,Sales,Sales Executive,3,Travel_Rarely,No,10302.0,7.0,0,8,1,2,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+176,40,Female,Divorced,Research & Development,Manufacturing Director,2,Travel_Rarely,No,6375.0,7.0,2,7,2,2,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+177,43,Female,Single,Research & Development,Manufacturing Director,3,Travel_Frequently,No,13228.0,10.0,2,10,4,3,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+178,43,Female,Married,Sales,Sales Executive,2,Travel_Frequently,No,5280.0,2.0,1,9,4,1,3,1,36-45,2-4 yrs,3K-5.9K,0,0
+179,49,Male,Single,Research & Development,Research Director,5,Non-Travel,No,16309.0,5.0,0,25,2,2,3,0,46-55,5-9 yrs,14K+,0,0
+180,46,Male,Divorced,Research & Development,Healthcare Representative,2,Travel_Rarely,No,6134.0,7.0,1,11,2,1,3,0,46-55,5-9 yrs,6K-8.9K,0,0
+181,33,Female,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4879.0,7.0,0,7,2,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+182,40,Male,Married,Sales,Sales Representative,1,Travel_Rarely,No,2173.0,4.0,1,12,1,4,3,0,36-45,2-4 yrs,Under 3K,0,0
+183,40,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,4754.0,7.0,1,7,4,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+184,42,Female,Divorced,Research & Development,Manufacturing Director,4,Travel_Rarely,No,17301.0,1.0,0,7,4,4,3,0,36-45,0-1 yrs,14K+,0,0
+185,41,Female,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,6378.0,3.0,2,17,4,3,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+186,31,Female,Single,Research & Development,Research Scientist,1,Travel_Frequently,No,3440.0,7.0,7,12,3,2,3,1,26-35,5-9 yrs,3K-5.9K,0,0
+187,33,Male,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,6811.0,1.0,1,12,1,3,3,1,26-35,0-1 yrs,6K-8.9K,0,0
+188,37,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,2739.0,10.0,1,13,1,2,3,0,36-45,10-19 yrs,Under 3K,0,0
+189,41,Male,Single,Research & Development,Research Director,4,Travel_Frequently,Yes,18587.0,6.0,2,17,4,2,3,0,36-45,5-9 yrs,14K+,0,0
+190,34,Male,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3681.0,5.0,0,12,1,3,4,1,26-35,5-9 yrs,3K-5.9K,0,0
+191,46,Female,Married,Research & Development,Research Director,4,Travel_Rarely,No,18360.0,7.0,6,22,4,2,3,0,46-55,5-9 yrs,14K+,0,0
+192,28,Male,Married,Sales,Sales Executive,3,Travel_Frequently,No,7507.0,3.0,0,3,3,2,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+193,38,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,9778.0,10.0,2,13,4,2,4,1,36-45,10-19 yrs,9K-13.9K,0,0
+194,49,Male,Married,Human Resources,Human Resources,2,Travel_Rarely,No,4926.0,4.0,4,14,1,2,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+195,48,Male,Married,Research & Development,Manufacturing Director,2,Travel_Rarely,No,6302.0,6.0,2,15,3,1,4,0,46-55,5-9 yrs,6K-8.9K,0,0
+196,31,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3071.0,6.0,0,6,3,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+197,32,Male,Divorced,Research & Development,Laboratory Technician,1,Non-Travel,No,2751.0,2.0,2,8,3,1,3,0,26-35,2-4 yrs,Under 3K,0,0
+198,29,Male,Single,Research & Development,Research Scientist,2,Travel_Frequently,No,5744.0,1.0,0,9,4,1,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+199,23,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3412.0,2.0,2,2,2,4,4,0,18-25,2-4 yrs,3K-5.9K,0,0
+200,39,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,Yes,5639.0,2.0,1,15,2,2,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+201,42,Male,Married,Research & Development,Research Scientist,1,Travel_Frequently,No,2893.0,16.0,2,16,4,3,3,0,36-45,10-19 yrs,Under 3K,0,0
+202,29,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3199.0,4.0,3,6,4,3,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+203,33,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3359.0,1.0,1,9,4,4,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+204,40,Female,Married,Research & Development,Research Scientist,1,Travel_Frequently,No,3766.0,2.0,0,15,1,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+205,23,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2129.0,2.0,1,2,1,2,3,0,18-25,2-4 yrs,Under 3K,0,0
+206,49,Male,Married,Sales,Sales Executive,4,Travel_Frequently,Yes,13684.0,5.0,0,17,2,3,3,0,46-55,5-9 yrs,9K-13.9K,0,0
+207,27,Male,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,6899.0,3.0,0,4,1,4,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+208,36,Female,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,No,7479.0,0.0,0,15,4,3,3,0,36-45,0-1 yrs,6K-8.9K,0,0
+209,37,Male,Divorced,Research & Development,Manufacturing Director,2,Travel_Rarely,No,5054.0,3.0,0,18,2,4,4,0,36-45,2-4 yrs,3K-5.9K,0,0
+210,38,Female,Single,Sales,Manager,2,Travel_Rarely,No,7246.0,4.0,0,10,4,1,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+211,43,Female,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,14044.0,2.0,1,17,3,1,3,0,36-45,2-4 yrs,14K+,0,0
+212,23,Male,Married,Sales,Manager,4,Travel_Rarely,Yes,16436.0,1.0,0,2,2,1,3,0,18-25,0-1 yrs,14K+,0,0
+213,50,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2348.0,9.0,2,31,4,1,3,0,46-55,5-9 yrs,Under 3K,0,0
+214,28,Male,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,2908.0,3.0,1,4,2,4,3,1,26-35,2-4 yrs,Under 3K,0,0
+215,52,Male,Single,Human Resources,Manager,4,Travel_Rarely,Yes,19555.0,1.0,1,18,2,1,4,0,46-55,0-1 yrs,14K+,0,0
+216,45,Female,Married,Sales,Manager,5,Travel_Rarely,No,13507.0,1.0,0,24,2,4,4,0,36-45,0-1 yrs,9K-13.9K,0,0
+217,29,Male,Married,Sales,Sales Representative,1,Travel_Rarely,No,2391.0,3.0,3,8,4,1,3,0,26-35,2-4 yrs,Under 3K,0,0
+218,34,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3434.0,0.0,0,7,3,3,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+219,47,Male,Married,Sales,Sales Executive,3,Non-Travel,No,11590.0,0.0,0,17,2,3,3,0,46-55,0-1 yrs,9K-13.9K,0,0
+220,40,Male,Single,Research & Development,Manufacturing Director,2,Travel_Rarely,No,8037.0,9.0,0,9,4,2,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+221,35,Female,Single,Sales,Sales Executive,2,Travel_Rarely,No,3737.0,2.0,2,10,1,3,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+222,47,Female,Married,Research & Development,Research Scientist,3,Non-Travel,No,15064.0,6.0,0,15,4,2,3,0,46-55,5-9 yrs,14K+,0,0
+223,42,Female,Married,Sales,Sales Executive,3,Non-Travel,No,8180.0,0.0,0,18,3,4,3,0,36-45,0-1 yrs,6K-8.9K,0,0
+224,37,Female,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,8938.0,4.0,0,5,2,1,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+225,32,Female,Married,Human Resources,Human Resources,2,Travel_Rarely,No,4856.0,7.0,5,7,1,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+226,25,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4097.0,2.0,0,2,4,1,3,1,18-25,2-4 yrs,3K-5.9K,0,0
+227,33,Female,Married,Research & Development,Manufacturing Director,2,Travel_Rarely,No,5258.0,3.0,3,6,4,3,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+228,37,Male,Single,Research & Development,Manufacturing Director,3,Travel_Frequently,No,11166.0,2.0,0,8,1,4,4,0,36-45,2-4 yrs,9K-13.9K,0,0
+229,34,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3783.0,0.0,0,9,1,4,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+230,38,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,1925.0,6.0,1,7,4,2,3,0,36-45,5-9 yrs,Under 3K,0,0
+231,35,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2128.0,11.0,0,16,4,3,4,0,26-35,10-19 yrs,Under 3K,0,0
+232,43,Male,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,3585.0,4.0,0,10,1,2,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+233,25,Male,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3091.0,2.0,1,2,3,3,4,0,18-25,2-4 yrs,3K-5.9K,0,0
+234,32,Male,Divorced,Research & Development,Manager,3,Travel_Rarely,Yes,8095.0,4.0,4,9,1,2,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+235,32,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3747.0,7.0,0,12,2,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+236,26,Male,Divorced,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,9374.0,7.0,0,7,4,1,3,1,26-35,5-9 yrs,9K-13.9K,0,0
+237,38,Male,Married,Human Resources,Human Resources,2,Travel_Frequently,No,8028.0,1.0,1,14,1,3,3,0,36-45,0-1 yrs,6K-8.9K,0,0
+238,32,Female,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,6059.0,0.0,0,8,4,3,3,0,26-35,0-1 yrs,6K-8.9K,0,0
+239,29,Male,Married,Research & Development,Laboratory Technician,1,Non-Travel,No,4288.0,3.0,3,6,1,1,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+240,33,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,2844.0,5.0,1,10,1,2,3,0,26-35,5-9 yrs,Under 3K,0,0
+241,39,Female,Married,Sales,Sales Executive,1,Travel_Rarely,No,2624.0,6.0,4,9,2,3,3,0,36-45,5-9 yrs,Under 3K,0,0
+242,44,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3103.0,11.0,0,11,1,4,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+243,40,Male,Divorced,Research & Development,Research Scientist,1,Travel_Frequently,No,2451.0,6.0,1,13,3,3,3,1,36-45,5-9 yrs,Under 3K,0,0
+244,24,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2012.0,5.0,2,5,1,1,3,0,18-25,5-9 yrs,Under 3K,0,0
+245,36,Female,Single,Research & Development,Research Scientist,3,Travel_Rarely,No,6395.0,3.0,0,16,1,1,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+246,35,Male,Married,Research & Development,Manager,4,Travel_Rarely,Yes,11587.0,3.0,1,10,1,3,3,0,26-35,2-4 yrs,9K-13.9K,0,0
+247,31,Female,Divorced,Sales,Manager,4,Travel_Frequently,No,17698.0,9.0,8,9,2,4,3,0,26-35,5-9 yrs,14K+,0,0
+248,38,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,6366.0,8.0,6,16,3,1,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+249,48,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,4517.0,7.0,2,14,1,2,3,0,46-55,5-9 yrs,3K-5.9K,0,0
+250,38,Male,Married,Human Resources,Manager,3,Travel_Frequently,Yes,8880.0,0.0,0,17,4,2,3,0,36-45,0-1 yrs,6K-8.9K,0,0
+251,31,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3380.0,2.0,2,10,1,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+252,40,Male,Single,Research & Development,Research Scientist,2,Travel_Frequently,Yes,6784.0,15.0,0,21,4,2,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+253,37,Male,Single,Sales,Sales Executive,2,Travel_Rarely,Yes,5611.0,4.0,4,12,3,4,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+254,41,Male,Single,Sales,Sales Executive,2,Travel_Frequently,No,3313.0,9.0,2,9,2,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+255,42,Male,Married,Research & Development,Healthcare Representative,3,Travel_Frequently,No,8024.0,1.0,1,22,4,3,3,1,36-45,0-1 yrs,6K-8.9K,0,0
+256,38,Male,Married,Sales,Sales Executive,4,Travel_Rarely,No,10312.0,7.0,1,7,3,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+257,40,Male,Married,Sales,Sales Representative,2,Travel_Frequently,No,5312.0,10.0,3,19,3,4,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+258,25,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4395.0,4.0,1,4,4,4,3,1,18-25,2-4 yrs,3K-5.9K,0,0
+259,41,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2356.0,4.0,1,7,3,4,3,0,36-45,2-4 yrs,Under 3K,0,0
+260,35,Female,Married,Research & Development,Healthcare Representative,2,Travel_Frequently,Yes,4659.0,5.0,5,5,3,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+261,36,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,1948.0,8.0,1,9,3,2,3,0,36-45,5-9 yrs,Under 3K,0,0
+262,41,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,5477.0,15.0,0,17,4,4,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+263,36,Female,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,No,9254.0,6.0,0,13,3,3,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+264,37,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,13231.0,1.0,0,8,3,3,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+265,28,Female,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4017.0,5.0,2,9,1,4,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+266,31,Female,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,6512.0,4.0,0,10,1,4,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+267,39,Female,Married,Sales,Sales Executive,3,Travel_Rarely,No,5815.0,1.0,0,15,4,2,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+268,32,Female,Married,Sales,Manager,3,Travel_Rarely,Yes,6036.0,10.0,3,11,3,1,3,0,26-35,10-19 yrs,6K-8.9K,0,0
+269,47,Female,Single,Sales,Sales Executive,3,Travel_Rarely,No,10189.0,3.0,0,24,4,1,3,0,46-55,2-4 yrs,9K-13.9K,0,0
+270,31,Female,Divorced,Research & Development,Healthcare Representative,3,Travel_Rarely,No,10160.0,3.0,0,12,2,3,4,1,26-35,2-4 yrs,9K-13.9K,0,0
+271,46,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,4519.0,2.0,1,27,3,2,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+272,38,Male,Married,Research & Development,Manager,4,Travel_Rarely,No,13521.0,5.0,2,14,4,1,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+273,51,Male,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,No,16214.0,2.0,1,11,2,3,3,0,46-55,2-4 yrs,14K+,0,0
+274,29,Male,Divorced,Sales,Sales Executive,2,Travel_Frequently,No,5124.0,8.0,1,8,1,3,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+275,47,Male,Divorced,Research & Development,Healthcare Representative,4,Travel_Rarely,Yes,19999.0,8.0,0,17,4,3,3,0,46-55,5-9 yrs,14K+,0,0
+276,33,Female,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,No,8315.0,1.0,1,8,2,3,3,0,26-35,0-1 yrs,6K-8.9K,0,0
+277,44,Male,Divorced,Research & Development,Laboratory Technician,2,Non-Travel,No,3859.0,0.0,0,19,2,2,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+278,52,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,8864.0,1.0,1,11,2,3,3,0,46-55,0-1 yrs,6K-8.9K,1,0
+279,47,Male,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,No,9592.0,10.0,2,10,4,3,3,0,46-55,10-19 yrs,9K-13.9K,0,0
+280,43,Female,Divorced,Research & Development,Healthcare Representative,2,Travel_Rarely,No,7034.0,19.0,0,19,2,3,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+281,36,Female,Married,Research & Development,Research Scientist,1,Non-Travel,No,3552.0,3.0,1,17,1,4,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+282,31,Male,Single,Sales,Sales Representative,2,Travel_Frequently,No,4367.0,7.0,0,7,4,3,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+283,43,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,No,10733.0,8.0,0,8,3,2,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+284,30,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,10497.0,8.0,1,8,3,3,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+285,31,Female,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,6764.0,4.0,0,9,2,3,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+286,31,Female,Divorced,Human Resources,Human Resources,3,Travel_Rarely,No,7206.0,3.0,3,8,1,1,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+287,41,Female,Married,Research & Development,Manufacturing Director,3,Non-Travel,No,10780.0,11.0,3,18,2,4,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+288,29,Female,Single,Research & Development,Research Scientist,2,Travel_Frequently,Yes,4399.0,2.0,2,6,4,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+289,33,Female,Divorced,Sales,Sales Representative,1,Travel_Rarely,No,3090.0,1.0,1,11,4,2,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+290,36,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,3610.0,2.0,0,12,1,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+291,34,Male,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,Yes,7067.0,2.0,1,15,1,1,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+292,33,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3908.0,3.0,2,5,2,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+293,29,Male,Single,Research & Development,Research Scientist,3,Non-Travel,No,10207.0,5.0,0,10,4,3,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+294,42,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2928.0,4.0,0,19,3,2,3,0,36-45,2-4 yrs,Under 3K,0,0
+295,38,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,No,10684.0,4.0,2,15,2,2,4,0,36-45,2-4 yrs,9K-13.9K,0,0
+296,28,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,5316.0,5.0,5,5,3,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+297,35,Male,Married,Sales,Sales Executive,2,Travel_Frequently,No,6791.0,7.0,2,7,1,4,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+298,28,Male,Married,Research & Development,Healthcare Representative,1,Travel_Rarely,Yes,2801.0,6.0,0,9,3,3,3,0,26-35,5-9 yrs,Under 3K,0,0
+299,27,Male,Single,Research & Development,Research Director,5,Travel_Rarely,No,17536.0,0.0,0,7,1,3,3,0,26-35,0-1 yrs,14K+,0,0
+300,37,Female,Married,Research & Development,Research Director,4,Non-Travel,No,18401.0,6.0,1,6,2,1,3,0,36-45,5-9 yrs,14K+,0,0
+301,40,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4417.0,11.0,6,11,4,3,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+302,24,Female,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3082.0,4.0,3,5,4,4,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+303,41,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,4515.0,1.0,1,16,4,1,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+304,43,Male,Married,Research & Development,Manager,3,Travel_Rarely,Yes,7638.0,12.0,0,12,3,2,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+305,36,Female,Married,Sales,Sales Executive,3,Travel_Rarely,No,11862.0,1.0,1,13,3,4,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+306,36,Female,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,Yes,6087.0,11.0,0,11,1,2,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+307,30,Male,Married,Human Resources,Human Resources,3,Travel_Frequently,Yes,8359.0,4.0,0,8,1,1,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+308,42,Male,Married,Research & Development,Healthcare Representative,1,Travel_Rarely,No,2750.0,10.0,3,22,2,4,4,0,36-45,10-19 yrs,Under 3K,0,0
+309,32,Male,Married,Research & Development,Manufacturing Director,2,Travel_Frequently,No,4287.0,7.0,7,7,1,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+310,46,Male,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,4458.0,11.0,6,20,1,1,4,0,46-55,10-19 yrs,3K-5.9K,0,0
+311,42,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,3223.0,5.0,0,8,1,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+312,39,Male,Married,Sales,Sales Executive,2,Non-Travel,No,3749.0,5.0,2,17,3,2,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+313,32,Female,Divorced,Sales,Sales Executive,1,Travel_Rarely,Yes,2484.0,7.0,1,7,3,2,3,1,26-35,5-9 yrs,Under 3K,0,0
+314,35,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3590.0,1.0,1,8,3,1,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+315,45,Male,Single,Research & Development,Research Scientist,2,Travel_Frequently,No,4754.0,3.0,1,12,3,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+316,35,Male,Single,Sales,Sales Executive,1,Travel_Frequently,No,2088.0,2.0,0,15,4,3,3,0,26-35,2-4 yrs,Under 3K,0,0
+317,52,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2486.0,2.0,0,21,4,1,3,1,46-55,2-4 yrs,Under 3K,0,0
+318,30,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2778.0,4.0,1,6,4,1,3,0,26-35,2-4 yrs,Under 3K,0,0
+319,48,Female,Single,Research & Development,Research Director,5,Travel_Frequently,No,17134.0,1.0,0,23,3,1,3,0,46-55,0-1 yrs,14K+,0,0
+320,33,Female,Single,Research & Development,Research Director,3,Travel_Frequently,Yes,11012.0,11.0,3,12,4,1,3,0,26-35,10-19 yrs,9K-13.9K,0,0
+321,35,Female,Single,Research & Development,Laboratory Technician,1,Non-Travel,No,1993.0,5.0,5,7,1,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+322,31,Male,Single,Sales,Sales Executive,2,Non-Travel,No,6086.0,5.0,1,10,3,4,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+323,40,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,13463.0,1.0,1,20,4,4,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+324,41,Female,Divorced,Sales,Manager,4,Travel_Rarely,No,19418.0,1.0,1,17,1,2,3,0,36-45,0-1 yrs,14K+,0,0
+325,39,Female,Single,Research & Development,Healthcare Representative,2,Non-Travel,No,4293.0,1.0,1,9,3,2,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+326,35,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,4619.0,8.0,4,8,3,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+327,40,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,3190.0,2.0,2,10,1,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+328,40,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,6972.0,7.0,1,7,4,1,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+329,35,Male,Divorced,Research & Development,Research Director,4,Non-Travel,No,17985.0,6.0,2,14,4,4,4,0,26-35,5-9 yrs,14K+,0,0
+330,38,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,8714.0,14.0,0,14,1,4,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+331,31,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,5988.0,6.0,2,8,4,4,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+332,44,Male,Single,Research & Development,Research Scientist,3,Travel_Rarely,No,6652.0,6.0,0,22,1,3,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+333,43,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,5061.0,2.0,0,11,3,4,3,0,36-45,2-4 yrs,3K-5.9K,1,0
+334,30,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2387.0,6.0,6,6,1,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+335,27,Male,Divorced,Sales,Sales Executive,1,Travel_Rarely,No,3421.0,4.0,1,4,2,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+336,34,Male,Married,Sales,Sales Representative,1,Travel_Rarely,No,2715.0,2.0,1,7,2,4,3,0,26-35,2-4 yrs,Under 3K,0,0
+337,31,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2966.0,7.0,4,8,4,4,4,1,26-35,5-9 yrs,Under 3K,0,0
+338,42,Male,Single,Research & Development,Manager,4,Travel_Rarely,No,17276.0,2.0,1,19,4,4,4,0,36-45,2-4 yrs,14K+,0,0
+339,33,Male,Single,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,4818.0,8.0,2,14,1,2,4,1,26-35,5-9 yrs,3K-5.9K,0,0
+340,30,Female,Divorced,Sales,Sales Executive,2,Non-Travel,No,4890.0,5.0,1,5,4,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+341,52,Male,Single,Research & Development,Research Director,4,Travel_Rarely,No,12409.0,3.0,0,14,2,3,4,0,46-55,2-4 yrs,9K-13.9K,0,0
+342,40,Female,Married,Sales,Sales Executive,3,Travel_Rarely,No,9050.0,9.0,0,10,1,3,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+343,34,Male,Married,Sales,Sales Executive,4,Travel_Rarely,No,19883.0,6.0,0,7,3,2,3,0,26-35,5-9 yrs,14K+,0,0
+344,36,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2709.0,0.0,0,11,1,1,3,0,36-45,0-1 yrs,Under 3K,0,0
+345,43,Female,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,10383.0,2.0,0,14,4,2,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+346,20,Male,Married,Human Resources,Human Resources,2,Travel_Rarely,No,4709.0,0.0,0,0,4,4,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+347,44,Male,Divorced,Research & Development,Manufacturing Director,4,Travel_Rarely,Yes,19999.0,0.0,0,13,4,4,3,0,36-45,0-1 yrs,14K+,0,0
+348,28,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,10098.0,8.0,0,8,1,4,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+349,45,Male,Single,Research & Development,Healthcare Representative,2,Travel_Frequently,No,5027.0,8.0,0,9,3,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+350,44,Female,Single,Human Resources,Human Resources,2,Travel_Rarely,No,5568.0,10.0,1,12,1,1,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+351,35,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2314.0,7.0,0,12,3,2,4,0,26-35,5-9 yrs,Under 3K,0,0
+352,30,Male,Married,Sales,Sales Executive,3,Non-Travel,No,8326.0,10.0,0,10,1,3,3,0,26-35,10-19 yrs,6K-8.9K,0,0
+353,39,Female,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,6574.0,5.0,1,19,3,3,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+354,29,Female,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,No,7729.0,4.0,1,10,1,2,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+355,21,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,2518.0,2.0,2,2,2,1,3,0,18-25,2-4 yrs,Under 3K,0,0
+356,38,Female,Divorced,Research & Development,Research Scientist,3,Travel_Rarely,No,10238.0,3.0,1,9,3,3,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+357,37,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2846.0,0.0,0,13,1,4,3,0,36-45,0-1 yrs,Under 3K,0,0
+358,29,Female,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,No,8950.0,5.0,3,8,4,3,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+359,30,Female,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,7286.0,7.0,0,10,2,2,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+360,23,Male,Married,Sales,Sales Representative,1,Non-Travel,No,3356.0,3.0,1,3,1,1,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+361,34,Female,Single,Research & Development,Healthcare Representative,3,Travel_Frequently,No,10341.0,10.0,1,10,3,3,3,0,26-35,10-19 yrs,9K-13.9K,0,0
+362,31,Male,Single,Research & Development,Research Scientist,3,Travel_Rarely,No,12434.0,6.0,0,6,1,1,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+363,31,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2619.0,0.0,0,5,3,1,3,1,26-35,0-1 yrs,Under 3K,0,0
+364,26,Male,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,6128.0,0.0,0,4,4,4,3,0,26-35,0-1 yrs,6K-8.9K,0,0
+365,45,Male,Single,Research & Development,Healthcare Representative,1,Travel_Frequently,No,2903.0,1.0,0,19,3,2,3,0,36-45,0-1 yrs,Under 3K,0,0
+366,36,Male,Divorced,Sales,Sales Executive,1,Travel_Rarely,Yes,2828.0,14.0,2,17,1,1,3,1,36-45,10-19 yrs,Under 3K,0,0
+367,30,Male,Divorced,Human Resources,Human Resources,3,Travel_Rarely,Yes,11807.0,5.0,3,5,4,2,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+368,41,Male,Single,Research & Development,Manager,3,Travel_Frequently,Yes,9348.0,6.0,2,14,2,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+369,38,Male,Married,Research & Development,Research Director,4,Travel_Rarely,No,13782.0,0.0,0,13,2,3,4,0,36-45,0-1 yrs,9K-13.9K,0,0
+370,46,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,15596.0,9.0,2,21,1,1,3,0,46-55,5-9 yrs,14K+,1,0
+371,44,Female,Divorced,Research & Development,Manufacturing Director,2,Travel_Rarely,No,5988.0,5.0,5,9,3,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+372,49,Female,Married,Research & Development,Manager,4,Travel_Rarely,No,19999.0,15.0,1,22,3,1,3,0,46-55,10-19 yrs,14K+,0,0
+373,22,Female,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,5194.0,1.0,1,1,3,1,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+374,36,Female,Married,Research & Development,Manufacturing Director,3,Travel_Frequently,No,11636.0,2.0,1,12,3,4,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+375,45,Female,Single,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3234.0,3.0,2,14,4,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+376,29,Male,Divorced,Sales,Sales Representative,1,Travel_Rarely,No,2548.0,1.0,0,9,2,1,3,0,26-35,0-1 yrs,Under 3K,0,0
+377,32,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,4827.0,1.0,1,9,2,2,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+378,27,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,3171.0,5.0,0,6,4,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+379,36,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,6023.0,4.0,4,9,2,4,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+380,32,Female,Married,Sales,Sales Executive,4,Travel_Rarely,Yes,9068.0,3.0,3,5,4,4,3,0,26-35,2-4 yrs,9K-13.9K,0,0
+381,42,Male,Single,Research & Development,Manufacturing Director,4,Travel_Rarely,No,19999.0,5.0,0,17,4,2,3,0,36-45,5-9 yrs,14K+,0,0
+382,42,Female,Divorced,Sales,Sales Executive,1,Travel_Rarely,No,3129.0,1.0,1,22,2,2,3,1,36-45,0-1 yrs,3K-5.9K,0,0
+383,28,Male,Divorced,Research & Development,Healthcare Representative,1,Travel_Rarely,No,2091.0,2.0,2,9,1,1,3,0,26-35,2-4 yrs,Under 3K,0,0
+384,44,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,5329.0,4.0,2,13,1,4,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+385,39,Female,Single,Sales,Manager,5,Travel_Rarely,No,19428.0,13.0,0,13,2,3,3,0,36-45,10-19 yrs,14K+,0,0
+386,35,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,5536.0,10.0,4,12,1,1,3,0,26-35,10-19 yrs,3K-5.9K,0,0
+387,39,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,3922.0,10.0,0,10,2,1,4,0,36-45,10-19 yrs,3K-5.9K,0,0
+388,31,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,2782.0,4.0,4,5,3,3,3,0,26-35,2-4 yrs,Under 3K,0,0
+389,46,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,7421.0,17.0,6,18,1,3,3,0,46-55,10-19 yrs,6K-8.9K,0,0
+390,39,Female,Married,Research & Development,Research Scientist,1,Travel_Frequently,No,4114.0,11.0,3,15,3,2,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+391,32,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3240.0,7.0,4,7,2,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+392,23,Female,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4524.0,3.0,0,4,3,4,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+393,28,Male,Single,Sales,Sales Representative,1,Travel_Frequently,No,2267.0,4.0,4,4,2,3,4,1,26-35,2-4 yrs,Under 3K,0,0
+394,29,Female,Single,Sales,Sales Executive,2,Travel_Frequently,No,7720.0,6.0,2,6,4,2,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+395,39,Female,Married,Human Resources,Human Resources,2,Travel_Rarely,Yes,5782.0,2.0,1,10,4,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+396,38,Male,Married,Research & Development,Manager,4,Travel_Frequently,No,19999.0,1.0,1,7,4,1,3,0,36-45,0-1 yrs,14K+,0,0
+397,40,Male,Married,Sales,Sales Executive,3,Travel_Frequently,No,10409.0,2.0,0,9,4,4,4,0,36-45,2-4 yrs,9K-13.9K,0,0
+398,30,Male,Single,Research & Development,Healthcare Representative,2,Travel_Frequently,No,4553.0,0.0,0,6,4,2,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+399,31,Female,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,8444.0,7.0,0,7,1,1,4,0,26-35,5-9 yrs,6K-8.9K,0,0
+400,45,Female,Single,Research & Development,Research Scientist,3,Non-Travel,No,15787.0,4.0,0,15,1,1,3,0,36-45,2-4 yrs,14K+,1,0
+401,37,Male,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,No,4266.0,1.0,1,17,3,3,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+402,38,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3110.0,2.0,0,6,3,2,3,1,36-45,2-4 yrs,3K-5.9K,0,0
+403,37,Female,Married,Sales,Sales Representative,1,Travel_Rarely,No,3363.0,3.0,1,14,1,2,4,1,36-45,2-4 yrs,3K-5.9K,0,0
+404,37,Female,Married,Sales,Sales Executive,2,Travel_Frequently,No,3834.0,1.0,0,18,1,4,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+405,44,Female,Single,Human Resources,Human Resources,1,Travel_Rarely,No,3544.0,13.0,6,13,1,4,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+406,31,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3249.0,3.0,1,6,3,3,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+407,31,Female,Single,Research & Development,Healthcare Representative,2,Travel_Frequently,No,4282.0,4.0,4,4,2,3,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+408,37,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,4982.0,4.0,0,13,3,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+409,38,Male,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,No,8354.0,4.0,0,16,4,1,4,0,36-45,2-4 yrs,6K-8.9K,0,0
+410,35,Male,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,10334.0,4.0,1,10,4,3,3,0,26-35,2-4 yrs,9K-13.9K,0,0
+411,39,Male,Married,Research & Development,Manufacturing Director,1,Travel_Frequently,No,3476.0,2.0,1,9,2,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+412,24,Female,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1925.0,2.0,2,2,4,2,3,0,18-25,2-4 yrs,Under 3K,0,0
+413,45,Male,Married,Research & Development,Research Director,5,Travel_Rarely,No,19999.0,3.0,3,17,1,2,4,0,36-45,2-4 yrs,14K+,0,0
+414,41,Female,Single,Research & Development,Healthcare Representative,2,Non-Travel,No,6912.0,10.0,0,12,2,1,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+415,39,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,2963.0,2.0,1,8,2,4,3,0,36-45,2-4 yrs,Under 3K,0,0
+416,25,Male,Single,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2634.0,2.0,0,2,3,3,3,1,18-25,2-4 yrs,Under 3K,0,0
+417,53,Male,Single,Research & Development,Manager,4,Travel_Rarely,No,10747.0,5.0,1,13,2,1,3,1,46-55,5-9 yrs,9K-13.9K,0,0
+418,49,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,4544.0,19.0,2,28,4,1,3,0,46-55,10-19 yrs,3K-5.9K,0,0
+419,37,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2525.0,4.0,0,8,3,2,3,1,36-45,2-4 yrs,Under 3K,0,0
+420,39,Male,Married,Research & Development,Research Scientist,1,Travel_Frequently,No,3585.0,5.0,0,8,2,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+421,38,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,5226.0,11.0,4,18,4,2,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+422,29,Female,Married,Human Resources,Human Resources,3,Travel_Rarely,Yes,10932.0,0.0,0,3,2,3,3,0,26-35,0-1 yrs,9K-13.9K,0,0
+423,35,Male,Divorced,Research & Development,Research Director,4,Travel_Rarely,No,13783.0,1.0,1,13,3,3,4,0,26-35,0-1 yrs,9K-13.9K,0,0
+424,30,Male,Divorced,Sales,Sales Executive,3,Travel_Rarely,Yes,10709.0,2.0,0,9,2,4,3,0,26-35,2-4 yrs,9K-13.9K,0,0
+425,29,Female,Divorced,Sales,Sales Executive,2,Travel_Frequently,Yes,3585.0,10.0,0,10,2,2,3,0,26-35,10-19 yrs,3K-5.9K,0,0
+426,32,Male,Divorced,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3333.0,2.0,2,13,2,4,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+427,27,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,8395.0,3.0,1,3,1,1,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+428,39,Female,Divorced,Sales,Sales Executive,1,Travel_Frequently,Yes,2369.0,10.0,3,13,2,2,3,0,36-45,10-19 yrs,Under 3K,0,0
+429,43,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,2109.0,9.0,3,21,1,3,3,0,36-45,5-9 yrs,Under 3K,0,0
+430,46,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,Yes,4466.0,10.0,1,22,4,4,3,0,46-55,10-19 yrs,3K-5.9K,0,0
+431,18,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2961.0,0.0,0,0,1,1,3,0,18-25,0-1 yrs,Under 3K,0,0
+432,30,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2330.0,2.0,2,6,4,4,3,0,26-35,2-4 yrs,Under 3K,0,0
+433,42,Male,Divorced,Research & Development,Manufacturing Director,3,Non-Travel,No,11480.0,2.0,0,12,1,3,4,0,36-45,2-4 yrs,9K-13.9K,0,0
+434,44,Male,Divorced,Research & Development,Laboratory Technician,2,Travel_Frequently,No,4161.0,4.0,1,24,2,2,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+435,35,Male,Single,Human Resources,Manager,3,Travel_Rarely,Yes,11745.0,7.0,3,7,3,1,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+436,30,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,4190.0,3.0,0,3,2,1,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+437,42,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,13303.0,2.0,0,13,2,2,4,0,36-45,2-4 yrs,9K-13.9K,0,0
+438,30,Female,Married,Sales,Sales Representative,1,Non-Travel,Yes,3196.0,6.0,1,6,4,2,3,1,26-35,5-9 yrs,3K-5.9K,0,0
+439,50,Female,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,9078.0,9.0,2,9,3,2,3,0,46-55,5-9 yrs,9K-13.9K,0,0
+440,33,Female,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,5267.0,4.0,3,5,1,4,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+441,48,Female,Married,Research & Development,Manufacturing Director,4,Non-Travel,No,12463.0,2.0,2,9,1,1,3,0,46-55,2-4 yrs,9K-13.9K,0,0
+442,37,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,Yes,1977.0,5.0,4,8,1,1,4,0,36-45,5-9 yrs,Under 3K,0,0
+443,29,Female,Single,Sales,Sales Executive,2,Non-Travel,No,7145.0,6.0,0,6,3,3,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+444,44,Female,Single,Research & Development,Healthcare Representative,4,Non-Travel,Yes,17873.0,9.0,0,21,1,1,3,0,36-45,5-9 yrs,14K+,0,0
+445,39,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2374.0,4.0,0,18,2,1,3,1,36-45,2-4 yrs,Under 3K,0,0
+446,21,Male,Single,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2189.0,1.0,1,1,2,3,3,0,18-25,0-1 yrs,Under 3K,0,0
+447,37,Male,Married,Sales,Manager,4,Travel_Rarely,Yes,12006.0,8.0,1,14,3,1,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+448,39,Male,Single,Research & Development,Research Director,5,Travel_Rarely,No,18327.0,5.0,5,9,2,3,3,0,36-45,5-9 yrs,14K+,0,0
+449,44,Male,Divorced,Research & Development,Research Scientist,3,Travel_Frequently,No,10263.0,3.0,1,13,2,3,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+450,42,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,5956.0,4.0,4,19,4,2,3,1,36-45,2-4 yrs,3K-5.9K,0,0
+451,34,Male,Divorced,Research & Development,Healthcare Representative,4,Non-Travel,No,15432.0,4.0,0,15,4,2,3,0,26-35,2-4 yrs,14K+,0,0
+452,50,Female,Single,Sales,Sales Executive,2,Travel_Frequently,Yes,5755.0,9.0,0,10,4,4,3,0,46-55,5-9 yrs,3K-5.9K,0,0
+453,18,Female,Single,Research & Development,Laboratory Technician,1,Non-Travel,No,3472.0,0.0,0,0,4,1,4,0,18-25,0-1 yrs,3K-5.9K,0,0
+454,34,Female,Married,Human Resources,Human Resources,2,Travel_Rarely,No,5392.0,0.0,0,11,1,3,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+455,37,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3061.0,13.0,6,13,1,4,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+456,31,Female,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3530.0,6.0,0,7,1,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+457,23,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,3815.0,1.0,1,1,3,1,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+458,42,Female,Married,Research & Development,Healthcare Representative,4,Travel_Rarely,Yes,12848.0,6.0,1,11,3,1,4,0,36-45,5-9 yrs,9K-13.9K,0,0
+459,27,Female,Married,Research & Development,Laboratory Technician,2,Travel_Frequently,No,3720.0,1.0,0,4,3,3,4,1,26-35,0-1 yrs,3K-5.9K,0,0
+460,35,Female,Divorced,Research & Development,Manufacturing Director,2,Travel_Rarely,No,6080.0,4.0,2,5,1,3,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+461,45,Female,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,No,7495.0,7.0,2,18,4,1,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+462,24,Male,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,5488.0,2.0,0,2,4,2,4,0,18-25,2-4 yrs,3K-5.9K,0,0
+463,33,Male,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,No,16420.0,2.0,0,13,2,4,4,0,26-35,2-4 yrs,14K+,1,0
+464,43,Male,Married,Human Resources,Human Resources,3,Travel_Rarely,No,14511.0,7.0,3,10,2,3,4,0,36-45,5-9 yrs,14K+,0,0
+465,37,Male,Single,Human Resources,Human Resources,2,Travel_Rarely,Yes,4521.0,3.0,2,14,1,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+466,35,Male,Single,Sales,Manager,4,Travel_Rarely,Yes,13977.0,1.0,1,7,2,4,4,0,26-35,0-1 yrs,9K-13.9K,0,0
+467,32,Female,Married,Research & Development,Healthcare Representative,4,Travel_Frequently,No,15247.0,5.0,5,5,1,2,4,0,26-35,5-9 yrs,14K+,0,0
+468,33,Male,Divorced,Sales,Sales Executive,1,Travel_Rarely,Yes,2245.0,10.0,3,13,1,1,3,0,26-35,10-19 yrs,Under 3K,0,0
+469,44,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2287.0,7.0,3,15,2,3,3,0,36-45,5-9 yrs,Under 3K,0,0
+470,49,Male,Married,Research & Development,Healthcare Representative,4,Travel_Rarely,No,12416.0,12.0,4,20,3,4,3,0,46-55,10-19 yrs,9K-13.9K,0,0
+471,36,Female,Divorced,Research & Development,Manufacturing Director,4,Travel_Rarely,Yes,17743.0,3.0,1,9,3,2,3,0,36-45,2-4 yrs,14K+,0,0
+472,36,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,12208.0,13.0,2,14,4,1,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+473,39,Male,Single,Sales,Manager,3,Travel_Rarely,No,11377.0,0.0,0,13,3,2,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+474,39,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,3631.0,5.0,5,19,4,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+475,49,Female,Single,Research & Development,Research Scientist,3,Travel_Rarely,Yes,11027.0,2.0,0,28,4,1,3,0,46-55,2-4 yrs,9K-13.9K,0,0
+476,45,Female,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,3164.0,5.0,0,11,3,2,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+477,33,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,5262.0,2.0,0,10,2,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+478,38,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,3027.0,8.0,0,18,1,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+479,29,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3633.0,4.0,4,4,3,3,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+480,41,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,5014.0,3.0,0,12,2,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+481,33,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2649.0,0.0,0,4,3,2,3,0,26-35,0-1 yrs,Under 3K,0,0
+482,32,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3613.0,3.0,0,10,3,3,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+483,33,Female,Married,Sales,Sales Representative,1,Travel_Rarely,No,3349.0,8.0,1,11,1,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+484,24,Male,Single,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,3143.0,0.0,0,5,2,2,3,1,18-25,0-1 yrs,3K-5.9K,0,0
+485,33,Female,Married,Research & Development,Laboratory Technician,2,Travel_Frequently,No,6811.0,5.0,2,8,1,3,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+486,41,Male,Single,Research & Development,Research Director,3,Travel_Rarely,No,9165.0,5.0,3,12,2,1,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+487,39,Male,Single,Research & Development,Research Director,4,Travel_Rarely,No,18279.0,1.0,1,7,2,4,3,0,36-45,0-1 yrs,14K+,0,0
+488,34,Male,Divorced,Research & Development,Manufacturing Director,2,Travel_Rarely,No,6737.0,7.0,1,8,4,3,3,1,26-35,5-9 yrs,6K-8.9K,0,0
+489,31,Male,Married,Research & Development,Research Scientist,1,Travel_Frequently,No,3034.0,1.0,1,8,2,2,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+490,24,Male,Single,Research & Development,Research Scientist,2,Non-Travel,No,5495.0,1.0,1,1,1,4,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+491,22,Male,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,2317.0,1.0,1,1,4,2,3,1,18-25,0-1 yrs,Under 3K,0,0
+492,45,Female,Married,Sales,Sales Executive,3,Travel_Rarely,No,7579.0,9.0,9,20,4,1,4,0,36-45,5-9 yrs,6K-8.9K,0,0
+493,38,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2653.0,0.0,0,11,1,2,4,0,36-45,0-1 yrs,Under 3K,0,0
+494,37,Female,Single,Research & Development,Manufacturing Director,3,Non-Travel,No,10496.0,1.0,0,6,3,2,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+495,34,Male,Married,Research & Development,Research Scientist,2,Non-Travel,No,5453.0,6.0,0,11,3,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+496,37,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2843.0,4.0,2,9,3,2,3,0,36-45,2-4 yrs,Under 3K,0,0
+497,46,Female,Married,Research & Development,Healthcare Representative,2,Non-Travel,No,5047.0,7.0,1,25,4,3,3,0,46-55,5-9 yrs,3K-5.9K,0,0
+498,22,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2933.0,1.0,1,1,4,3,3,0,18-25,0-1 yrs,Under 3K,0,0
+499,36,Female,Single,Research & Development,Laboratory Technician,3,Travel_Rarely,No,9103.0,6.0,0,13,1,3,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+500,40,Male,Single,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4438.0,1.0,1,8,2,2,3,1,36-45,0-1 yrs,3K-5.9K,0,0
+501,28,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2997.0,3.0,3,9,1,1,4,0,26-35,2-4 yrs,Under 3K,0,0
+502,29,Male,Divorced,Sales,Sales Representative,1,Non-Travel,Yes,3794.0,5.0,2,5,2,4,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+503,35,Female,Married,Research & Development,Research Scientist,1,Travel_Frequently,No,2911.0,2.0,0,7,4,1,4,0,26-35,2-4 yrs,Under 3K,0,0
+504,36,Male,Single,Sales,Sales Executive,3,Non-Travel,Yes,10541.0,7.0,0,7,1,3,3,1,36-45,5-9 yrs,9K-13.9K,0,0
+505,30,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,Yes,5095.0,9.0,0,9,4,4,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+506,35,Female,Single,Sales,Sales Executive,2,Travel_Rarely,No,8728.0,7.0,0,7,2,4,4,0,26-35,5-9 yrs,6K-8.9K,1,0
+507,44,Female,Divorced,Human Resources,Human Resources,3,Travel_Frequently,No,10855.0,6.0,1,25,3,2,4,0,36-45,5-9 yrs,9K-13.9K,0,0
+508,35,Female,Married,Research & Development,Healthcare Representative,1,Non-Travel,No,1970.0,6.0,6,8,4,3,3,0,26-35,5-9 yrs,Under 3K,0,0
+509,32,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,4205.0,8.0,0,8,1,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+510,32,Female,Married,Sales,Sales Representative,1,Travel_Rarely,Yes,2807.0,2.0,1,8,4,4,3,1,26-35,2-4 yrs,Under 3K,0,0
+511,38,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,4072.0,2.0,2,19,3,2,3,1,36-45,2-4 yrs,3K-5.9K,0,0
+512,39,Female,Divorced,Human Resources,Human Resources,3,Travel_Rarely,No,11568.0,11.0,2,11,1,4,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+513,33,Female,Single,Sales,Sales Executive,3,Travel_Rarely,No,11589.0,10.0,2,14,4,3,3,0,26-35,10-19 yrs,9K-13.9K,0,0
+514,35,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2682.0,5.0,5,11,4,1,4,0,26-35,5-9 yrs,Under 3K,0,0
+515,30,Male,Divorced,Research & Development,Research Director,3,Travel_Rarely,No,9161.0,7.0,1,7,3,1,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+516,46,Male,Single,Research & Development,Research Scientist,2,Travel_Rarely,Yes,3952.0,8.0,1,13,2,1,3,0,46-55,5-9 yrs,3K-5.9K,0,0
+517,28,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,5257.0,3.0,0,3,1,3,3,1,26-35,2-4 yrs,3K-5.9K,1,0
+518,38,Female,Single,Research & Development,Manager,4,Non-Travel,Yes,12673.0,5.0,2,8,2,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+519,32,Female,Divorced,Research & Development,Research Scientist,1,Non-Travel,No,3825.0,9.0,1,10,3,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+520,19,Female,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3098.0,0.0,0,0,2,4,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+521,32,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,4091.0,7.0,1,12,1,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+522,36,Male,Single,Research & Development,Manager,5,Travel_Rarely,Yes,19999.0,1.0,1,16,3,4,3,0,36-45,0-1 yrs,14K+,0,0
+523,20,Male,Single,Human Resources,Human Resources,2,Non-Travel,Yes,4581.0,1.0,0,1,4,2,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+524,30,Female,Single,Sales,Sales Representative,1,Travel_Rarely,No,3225.0,2.0,2,5,3,1,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+525,32,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,8921.0,8.0,2,8,1,3,4,0,26-35,5-9 yrs,6K-8.9K,0,0
+526,38,Female,Single,Research & Development,Manager,4,Travel_Rarely,No,19999.0,6.0,1,6,2,3,3,0,36-45,5-9 yrs,14K+,0,0
+527,36,Male,Married,Research & Development,Research Scientist,2,Non-Travel,Yes,4445.0,4.0,4,11,1,4,3,1,36-45,2-4 yrs,3K-5.9K,0,0
+528,42,Female,Single,Research & Development,Research Scientist,3,Travel_Rarely,Yes,11216.0,5.0,3,14,3,3,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+529,22,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,6412.0,2.0,2,2,4,2,3,0,18-25,2-4 yrs,6K-8.9K,0,0
+530,32,Female,Divorced,Research & Development,Manufacturing Director,3,Non-Travel,No,10566.0,9.0,0,9,4,2,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+531,30,Male,Married,Sales,Sales Representative,1,Travel_Rarely,Yes,2650.0,9.0,0,9,4,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+532,31,Male,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,No,17505.0,8.0,3,8,4,4,3,0,26-35,5-9 yrs,14K+,0,0
+533,38,Female,Married,Human Resources,Human Resources,2,Travel_Frequently,No,4427.0,2.0,2,9,2,3,4,0,36-45,2-4 yrs,3K-5.9K,0,0
+534,26,Female,Married,Research & Development,Manager,3,Travel_Rarely,No,7975.0,4.0,1,6,4,2,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+535,33,Male,Single,Research & Development,Manager,3,Travel_Frequently,Yes,12008.0,4.0,0,10,3,3,3,1,26-35,2-4 yrs,9K-13.9K,0,0
+536,30,Male,Married,Sales,Sales Representative,1,Travel_Frequently,No,2561.0,2.0,2,5,2,1,3,1,26-35,2-4 yrs,Under 3K,0,0
+537,32,Female,Single,Sales,Sales Executive,3,Travel_Rarely,No,10365.0,10.0,2,10,1,1,3,0,26-35,10-19 yrs,9K-13.9K,0,0
+538,50,Female,Single,Human Resources,Manager,4,Travel_Rarely,No,8483.0,9.0,0,24,2,1,3,0,46-55,5-9 yrs,6K-8.9K,0,0
+539,36,Male,Married,Research & Development,Healthcare Representative,3,Travel_Frequently,No,12722.0,2.0,2,15,1,1,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+540,33,Male,Single,Sales,Sales Executive,2,Non-Travel,Yes,5435.0,7.0,3,12,1,4,3,1,26-35,5-9 yrs,3K-5.9K,0,0
+541,47,Female,Single,Sales,Sales Executive,3,Non-Travel,Yes,10835.0,8.0,1,15,2,4,3,1,46-55,5-9 yrs,9K-13.9K,0,0
+542,31,Female,Divorced,Sales,Sales Executive,2,Non-Travel,No,5195.0,3.0,3,3,3,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+543,24,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4786.0,2.0,2,4,1,1,3,0,18-25,2-4 yrs,3K-5.9K,1,0
+544,56,Male,Single,Research & Development,Research Director,5,Travel_Frequently,No,19999.0,4.0,0,31,1,3,4,0,56+,2-4 yrs,14K+,0,0
+545,36,Male,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2366.0,5.0,3,7,3,4,3,0,36-45,5-9 yrs,Under 3K,0,0
+546,33,Male,Married,Sales,Sales Executive,4,Travel_Rarely,No,14775.0,5.0,1,5,2,3,3,0,26-35,5-9 yrs,14K+,0,0
+547,38,Male,Married,Research & Development,Research Scientist,3,Travel_Rarely,No,7626.0,5.0,0,14,4,3,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+548,27,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2571.0,1.0,1,8,4,1,3,0,26-35,0-1 yrs,Under 3K,0,0
+549,27,Female,Single,Research & Development,Laboratory Technician,2,Travel_Rarely,No,5313.0,6.0,0,6,3,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+550,49,Male,Married,Sales,Sales Executive,4,Travel_Rarely,No,14244.0,12.0,2,12,3,3,3,0,46-55,10-19 yrs,14K+,0,0
+551,40,Male,Divorced,Research & Development,Research Director,5,Non-Travel,No,19999.0,1.0,1,16,2,3,3,0,36-45,0-1 yrs,14K+,0,0
+552,44,Male,Married,Research & Development,Research Director,5,Travel_Rarely,Yes,12853.0,1.0,1,22,3,4,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+553,31,Male,Single,Sales,Sales Executive,2,Travel_Rarely,Yes,4026.0,5.0,1,5,2,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+554,30,Female,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,5580.0,2.0,1,7,2,4,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+555,32,Male,Divorced,Sales,Manager,3,Travel_Rarely,No,6782.0,8.0,6,12,2,3,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+556,41,Female,Married,Sales,Sales Executive,3,Travel_Rarely,No,9029.0,6.0,0,9,1,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+557,30,Female,Single,Sales,Sales Executive,3,Travel_Rarely,Yes,17997.0,3.0,0,11,4,4,3,0,26-35,2-4 yrs,14K+,1,0
+558,36,Male,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,No,5793.0,6.0,0,6,4,4,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+559,46,Male,Single,Research & Development,Research Scientist,2,Non-Travel,No,8451.0,2.0,2,17,4,4,3,0,46-55,2-4 yrs,6K-8.9K,1,0
+560,52,Female,Married,Research & Development,Manager,4,Travel_Frequently,No,13046.0,6.0,0,25,4,2,3,0,46-55,5-9 yrs,9K-13.9K,0,0
+561,34,Male,Divorced,Human Resources,Human Resources,2,Travel_Rarely,No,5668.0,2.0,0,11,4,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+562,39,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2927.0,3.0,1,17,3,3,3,0,36-45,2-4 yrs,Under 3K,0,0
+563,40,Female,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,3145.0,2.0,1,16,4,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+564,30,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,4212.0,7.0,2,7,3,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+565,39,Male,Single,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4706.0,13.0,3,13,1,3,3,1,36-45,10-19 yrs,3K-5.9K,0,0
+566,36,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,5899.0,9.0,1,9,3,4,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+567,26,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,4513.0,4.0,0,4,3,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+568,50,Female,Married,Research & Development,Research Scientist,3,Travel_Rarely,No,7511.0,3.0,3,14,3,2,3,0,46-55,2-4 yrs,6K-8.9K,0,0
+569,28,Female,Married,Sales,Sales Executive,2,Travel_Frequently,No,5290.0,5.0,1,8,4,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+570,34,Male,Single,Sales,Sales Executive,1,Travel_Frequently,No,2797.0,7.0,0,7,1,2,3,1,26-35,5-9 yrs,Under 3K,0,0
+571,27,Male,Married,Research & Development,Laboratory Technician,2,Non-Travel,No,4545.0,4.0,0,4,2,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+572,39,Male,Single,Research & Development,Manufacturing Director,3,Travel_Frequently,No,11220.0,10.0,0,13,4,2,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+573,36,Female,Divorced,Research & Development,Research Scientist,2,Travel_Frequently,No,6218.0,14.0,1,14,2,3,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+574,55,Female,Divorced,Sales,Sales Executive,3,Travel_Rarely,Yes,9986.0,1.0,1,28,1,2,4,1,46-55,0-1 yrs,9K-13.9K,0,0
+575,42,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,6126.0,15.0,0,16,2,3,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+576,28,Female,Single,Sales,Sales Executive,1,Travel_Rarely,No,3339.0,5.0,2,5,4,3,4,1,26-35,5-9 yrs,3K-5.9K,0,0
+577,38,Female,Divorced,Sales,Sales Executive,3,Travel_Rarely,Yes,10847.0,11.0,0,17,3,1,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+578,31,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,3993.0,7.0,0,8,3,3,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+579,50,Male,Divorced,Research & Development,Research Director,4,Travel_Rarely,No,17583.0,6.0,1,15,4,3,3,0,46-55,5-9 yrs,14K+,0,0
+580,29,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3437.0,6.0,0,6,3,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+581,32,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,6656.0,4.0,0,5,1,2,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+582,42,Male,Married,Research & Development,Research Director,5,Travel_Frequently,No,19999.0,1.0,1,7,3,3,3,0,36-45,0-1 yrs,14K+,0,0
+583,33,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,2215.0,8.0,0,10,2,3,3,0,26-35,5-9 yrs,Under 3K,0,0
+584,38,Male,Single,Research & Development,Manufacturing Director,3,Travel_Frequently,No,9120.0,9.0,5,15,1,2,4,0,36-45,5-9 yrs,9K-13.9K,0,0
+585,34,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,6020.0,4.0,1,14,2,1,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+586,52,Male,Married,Research & Development,Manager,5,Travel_Rarely,No,19999.0,12.0,0,21,3,2,3,0,46-55,10-19 yrs,14K+,0,0
+587,31,Male,Divorced,Sales,Sales Representative,1,Non-Travel,No,2920.0,4.0,1,5,1,4,3,0,26-35,2-4 yrs,Under 3K,0,0
+588,36,Male,Married,Sales,Sales Executive,3,Travel_Frequently,No,11284.0,3.0,1,15,2,2,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+589,55,Male,Married,Sales,Manager,4,Travel_Rarely,Yes,17500.0,5.0,5,33,4,2,3,0,46-55,5-9 yrs,14K+,0,0
+590,30,Male,Married,Sales,Sales Executive,1,Travel_Rarely,No,3625.0,1.0,1,9,3,3,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+591,31,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2134.0,2.0,0,11,3,1,4,0,26-35,2-4 yrs,Under 3K,0,0
+592,40,Male,Single,Research & Development,Manufacturing Director,5,Non-Travel,No,12785.0,2.0,2,9,4,3,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+593,42,Female,Divorced,Sales,Manager,3,Travel_Frequently,No,9147.0,13.0,1,17,1,2,4,0,36-45,10-19 yrs,9K-13.9K,0,0
+594,40,Male,Single,Research & Development,Research Scientist,3,Travel_Rarely,No,9552.0,1.0,1,12,3,3,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+595,29,Female,Divorced,Human Resources,Human Resources,1,Travel_Frequently,No,2227.0,6.0,2,6,4,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+596,33,Male,Divorced,Research & Development,Healthcare Representative,2,Travel_Rarely,No,5897.0,12.0,1,14,2,1,3,1,26-35,10-19 yrs,3K-5.9K,0,0
+597,38,Female,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,No,7083.0,7.0,0,17,2,1,4,0,36-45,5-9 yrs,6K-8.9K,0,0
+598,27,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2777.0,7.0,1,8,3,3,3,0,26-35,5-9 yrs,Under 3K,0,0
+599,37,Female,Single,Sales,Sales Executive,4,Travel_Rarely,No,19999.0,8.0,2,8,3,2,3,0,36-45,5-9 yrs,14K+,0,0
+600,25,Female,Divorced,Human Resources,Human Resources,2,Travel_Rarely,No,4685.0,2.0,0,2,4,2,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+601,31,Female,Divorced,Human Resources,Human Resources,3,Travel_Rarely,Yes,9695.0,11.0,2,11,1,1,3,0,26-35,10-19 yrs,9K-13.9K,0,0
+602,38,Female,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4710.0,6.0,0,8,2,4,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+603,54,Female,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,8343.0,12.0,1,16,2,4,3,0,46-55,10-19 yrs,6K-8.9K,0,0
+604,22,Male,Single,Sales,Sales Executive,2,Travel_Rarely,Yes,6249.0,2.0,1,3,3,3,3,0,18-25,2-4 yrs,6K-8.9K,0,0
+605,48,Female,Married,Research & Development,Manufacturing Director,3,Travel_Frequently,Yes,6203.0,18.0,3,18,1,2,3,0,46-55,10-19 yrs,6K-8.9K,0,0
+606,40,Male,Single,Research & Development,Research Scientist,2,Travel_Frequently,Yes,4139.0,12.0,1,12,4,4,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+607,27,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1738.0,7.0,3,7,1,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+608,26,Female,Married,Sales,Sales Executive,1,Travel_Rarely,No,2314.0,4.0,1,4,4,3,3,0,26-35,2-4 yrs,Under 3K,0,0
+609,23,Male,Single,Research & Development,Laboratory Technician,1,Non-Travel,Yes,2538.0,3.0,0,3,2,2,4,1,18-25,2-4 yrs,Under 3K,0,0
+610,20,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2385.0,1.0,1,1,2,2,4,0,18-25,0-1 yrs,Under 3K,0,0
+611,18,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2840.0,0.0,0,0,1,1,3,0,18-25,0-1 yrs,Under 3K,0,0
+612,28,Male,Married,Human Resources,Human Resources,2,Travel_Rarely,No,4005.0,3.0,0,8,1,3,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+613,46,Female,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,No,19999.0,6.0,3,9,3,2,3,0,46-55,5-9 yrs,14K+,0,0
+614,39,Female,Divorced,Sales,Sales Executive,3,Travel_Rarely,Yes,8447.0,4.0,0,12,4,1,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+615,38,Female,Single,Research & Development,Research Director,4,Travel_Rarely,No,13039.0,13.0,3,18,2,3,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+616,50,Male,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,No,4787.0,6.0,4,21,4,3,3,0,46-55,5-9 yrs,3K-5.9K,0,0
+617,26,Male,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,10718.0,7.0,0,7,4,4,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+618,28,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2726.0,2.0,2,9,1,1,3,1,26-35,2-4 yrs,Under 3K,0,0
+619,45,Male,Single,Research & Development,Research Director,3,Travel_Rarely,No,8658.0,10.0,0,17,2,1,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+620,38,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,12002.0,3.0,0,14,1,1,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+621,42,Male,Single,Research & Development,Manager,4,Travel_Rarely,No,17611.0,2.0,2,11,1,2,3,0,36-45,2-4 yrs,14K+,0,0
+622,34,Female,Single,Research & Development,Research Director,4,Travel_Rarely,No,19186.0,3.0,3,14,1,2,4,0,26-35,2-4 yrs,14K+,0,0
+623,34,Female,Single,Sales,Sales Executive,4,Travel_Rarely,No,11614.0,9.0,0,13,3,2,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+624,22,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1933.0,1.0,1,1,2,3,3,1,18-25,0-1 yrs,Under 3K,0,0
+625,42,Male,Married,Sales,Sales Representative,2,Travel_Rarely,No,4144.0,6.0,1,10,3,1,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+626,27,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,5456.0,3.0,2,3,1,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+627,39,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,9671.0,11.0,1,12,1,2,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+628,47,Female,Single,Sales,Sales Executive,2,Non-Travel,No,8404.0,10.0,3,10,3,3,3,0,46-55,10-19 yrs,6K-8.9K,1,0
+629,38,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,9905.0,5.0,3,11,4,1,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+630,35,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3946.0,10.0,2,12,3,1,3,0,26-35,10-19 yrs,3K-5.9K,0,0
+631,23,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2276.0,1.0,0,4,2,2,3,0,18-25,0-1 yrs,Under 3K,0,0
+632,24,Female,Married,Human Resources,Human Resources,2,Travel_Rarely,No,4234.0,3.0,0,3,2,3,3,1,18-25,2-4 yrs,3K-5.9K,0,0
+633,33,Male,Single,Sales,Sales Executive,3,Travel_Frequently,No,11167.0,8.0,5,8,3,1,4,0,26-35,5-9 yrs,9K-13.9K,0,0
+634,28,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4106.0,1.0,1,4,1,1,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+635,34,Male,Married,Sales,Sales Executive,3,Travel_Rarely,Yes,7531.0,5.0,0,5,2,3,4,1,26-35,5-9 yrs,6K-8.9K,0,0
+636,48,Male,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,Yes,17463.0,0.0,0,11,1,4,3,0,46-55,0-1 yrs,14K+,0,0
+637,38,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2711.0,14.0,2,14,3,4,3,0,36-45,10-19 yrs,Under 3K,0,0
+638,38,Male,Single,Research & Development,Research Scientist,3,Travel_Rarely,No,10960.0,15.0,0,15,3,4,4,0,36-45,10-19 yrs,9K-13.9K,0,0
+639,39,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,4446.0,3.0,1,13,1,2,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+640,29,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2327.0,4.0,0,4,3,3,4,0,26-35,2-4 yrs,Under 3K,0,0
+641,37,Male,Single,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,5247.0,0.0,0,12,1,3,3,1,36-45,0-1 yrs,3K-5.9K,0,0
+642,45,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,5411.0,1.0,1,12,3,2,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+643,31,Male,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3698.0,9.0,2,9,2,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+644,29,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,7886.0,3.0,1,8,4,4,4,0,26-35,2-4 yrs,6K-8.9K,0,0
+645,24,Male,Single,Sales,Sales Executive,2,Non-Travel,Yes,4157.0,3.0,1,3,1,2,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+646,39,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,3220.0,9.0,1,9,4,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+647,31,Male,Single,Research & Development,Research Scientist,2,Travel_Frequently,Yes,8079.0,3.0,0,11,1,4,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+648,47,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,7073.0,0.0,0,13,1,3,3,0,46-55,0-1 yrs,6K-8.9K,0,0
+649,39,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,5334.0,5.0,1,9,3,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+650,28,Female,Single,Sales,Sales Representative,2,Travel_Frequently,No,5004.0,8.0,0,8,1,2,3,1,26-35,5-9 yrs,3K-5.9K,0,0
+651,30,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,6719.0,0.0,0,8,3,2,4,0,26-35,0-1 yrs,6K-8.9K,0,0
+652,27,Male,Married,Research & Development,Laboratory Technician,1,Non-Travel,No,3231.0,4.0,0,4,3,2,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+653,35,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,6944.0,8.0,0,8,4,1,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+654,44,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,3906.0,6.0,0,19,4,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+655,31,Male,Single,Research & Development,Laboratory Technician,1,Travel_Frequently,No,3449.0,2.0,2,5,4,1,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+656,33,Female,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,5926.0,8.0,0,10,2,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+657,33,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,5583.0,1.0,0,9,4,2,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+658,49,Male,Single,Research & Development,Research Director,4,Non-Travel,Yes,15134.0,6.0,0,11,2,3,4,0,46-55,5-9 yrs,14K+,0,0
+659,26,Male,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3145.0,3.0,3,6,2,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+660,32,Male,Married,Sales,Sales Executive,2,Non-Travel,Yes,5550.0,1.0,1,11,3,2,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+661,44,Male,Single,Human Resources,Manager,5,Travel_Frequently,No,16123.0,0.0,0,25,3,2,3,0,36-45,0-1 yrs,14K+,0,0
+662,23,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,3586.0,2.0,2,2,2,3,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+663,39,Male,Single,Human Resources,Human Resources,2,Travel_Rarely,Yes,6573.0,7.0,0,16,3,1,4,0,36-45,5-9 yrs,6K-8.9K,0,0
+664,49,Male,Divorced,Research & Development,Manufacturing Director,4,Travel_Rarely,No,10738.0,7.0,3,15,1,4,3,0,46-55,5-9 yrs,9K-13.9K,0,0
+665,39,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,5107.0,7.0,0,11,1,2,3,0,36-45,5-9 yrs,3K-5.9K,1,0
+666,30,Male,Married,Research & Development,Laboratory Technician,2,Non-Travel,Yes,3993.0,5.0,3,8,3,2,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+667,39,Male,Married,Research & Development,Research Scientist,2,Non-Travel,No,5601.0,0.0,0,18,2,3,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+668,35,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2737.0,0.0,0,14,4,4,3,0,26-35,0-1 yrs,Under 3K,0,0
+669,24,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,Yes,4127.0,3.0,0,5,4,2,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+670,33,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2308.0,9.0,1,12,4,4,4,0,26-35,5-9 yrs,Under 3K,0,0
+671,40,Female,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3618.0,9.0,2,12,4,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+672,37,Female,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,No,5316.0,3.0,2,8,3,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+673,27,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2845.0,2.0,2,2,2,3,3,0,26-35,2-4 yrs,Under 3K,0,0
+674,41,Female,Single,Sales,Sales Executive,1,Travel_Rarely,No,3276.0,5.0,5,20,3,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+675,34,Female,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,No,19999.0,5.0,1,11,2,3,3,0,26-35,5-9 yrs,14K+,0,0
+676,27,Female,Married,Sales,Sales Executive,2,Travel_Frequently,Yes,4428.0,3.0,3,8,2,4,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+677,21,Female,Single,Research & Development,Research Scientist,1,Travel_Frequently,No,3063.0,2.0,1,2,3,3,3,1,18-25,2-4 yrs,3K-5.9K,0,0
+678,38,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,4891.0,5.0,0,7,2,4,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+679,32,Female,Single,Sales,Sales Executive,2,Travel_Rarely,No,6888.0,1.0,0,5,4,4,3,0,26-35,0-1 yrs,6K-8.9K,0,0
+680,48,Male,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,8180.0,1.0,1,15,1,1,4,0,46-55,0-1 yrs,6K-8.9K,0,0
+681,34,Male,Divorced,Sales,Sales Representative,1,Travel_Rarely,Yes,2759.0,8.0,0,11,2,1,3,1,26-35,5-9 yrs,Under 3K,0,0
+682,44,Male,Single,Research & Development,Research Scientist,3,Non-Travel,No,7191.0,2.0,2,17,2,3,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+683,36,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2865.0,12.0,1,16,3,1,3,0,36-45,10-19 yrs,Under 3K,0,0
+684,40,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,Yes,5835.0,0.0,0,7,1,1,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+685,40,Female,Single,Sales,Sales Executive,2,Non-Travel,No,5963.0,9.0,5,12,4,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+686,35,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2484.0,2.0,1,14,2,1,3,0,26-35,2-4 yrs,Under 3K,0,0
+687,45,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,12601.0,1.0,1,10,3,2,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+688,34,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,6454.0,8.0,1,13,3,2,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+689,38,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,13413.0,3.0,1,12,3,2,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+690,30,Female,Married,Sales,Sales Executive,1,Travel_Frequently,No,2758.0,1.0,0,7,4,3,3,0,26-35,0-1 yrs,Under 3K,0,0
+691,46,Female,Married,Research & Development,Healthcare Representative,3,Travel_Frequently,Yes,6447.0,7.0,3,11,3,1,3,0,46-55,5-9 yrs,6K-8.9K,0,0
+692,32,Female,Single,Sales,Sales Executive,1,Travel_Rarely,No,2754.0,0.0,0,11,3,2,4,0,26-35,0-1 yrs,Under 3K,0,0
+693,40,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3003.0,4.0,1,7,4,3,3,1,36-45,2-4 yrs,3K-5.9K,0,0
+694,18,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4078.0,0.0,0,0,4,1,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+695,42,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,12975.0,9.0,0,16,4,1,4,0,36-45,5-9 yrs,9K-13.9K,0,0
+696,20,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2048.0,0.0,0,0,4,1,3,0,18-25,0-1 yrs,Under 3K,0,0
+697,31,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,3012.0,4.0,0,7,1,3,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+698,42,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,8911.0,5.0,1,15,1,4,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+699,26,Female,Married,Sales,Sales Executive,3,Non-Travel,No,10125.0,3.0,0,6,2,3,3,0,26-35,2-4 yrs,9K-13.9K,0,0
+700,25,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3597.0,3.0,1,3,2,1,4,1,18-25,2-4 yrs,3K-5.9K,0,0
+701,30,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,6871.0,5.0,0,5,3,3,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+702,37,Female,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,No,9323.0,3.0,0,6,4,4,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+703,33,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,4014.0,6.0,1,9,2,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+704,39,Female,Divorced,Research & Development,Research Scientist,1,Non-Travel,No,4287.0,10.0,1,10,1,1,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+705,37,Female,Single,Research & Development,Research Scientist,2,Travel_Frequently,Yes,5580.0,7.0,2,11,3,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+706,36,Male,Divorced,Research & Development,Research Scientist,2,Travel_Frequently,No,5366.0,0.0,0,12,2,3,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+707,36,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,6728.0,0.0,0,16,2,3,3,0,36-45,0-1 yrs,6K-8.9K,0,0
+708,39,Male,Married,Sales,Sales Executive,4,Travel_Rarely,No,17711.0,9.0,3,19,3,3,3,0,36-45,5-9 yrs,14K+,0,0
+709,29,Male,Married,Sales,Sales Executive,3,Travel_Frequently,Yes,10160.0,5.0,0,5,1,1,3,1,26-35,5-9 yrs,9K-13.9K,0,0
+710,35,Female,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4628.0,3.0,3,6,2,4,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+711,27,Female,Single,Research & Development,Healthcare Representative,4,Travel_Rarely,No,19999.0,4.0,2,4,3,2,3,0,26-35,2-4 yrs,14K+,0,0
+712,19,Male,Married,Sales,Sales Representative,1,Travel_Rarely,No,2959.0,0.0,0,0,4,1,3,1,18-25,0-1 yrs,Under 3K,0,0
+713,35,Female,Single,Sales,Sales Executive,2,Non-Travel,No,5492.0,8.0,3,8,1,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+714,42,Male,Single,Research & Development,Manager,3,Travel_Rarely,No,9973.0,5.0,1,7,3,3,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+715,29,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2623.0,6.0,0,8,1,2,3,0,26-35,5-9 yrs,Under 3K,0,0
+716,33,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2682.0,0.0,0,6,3,4,3,0,26-35,0-1 yrs,Under 3K,0,0
+717,29,Male,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,5713.0,3.0,2,4,4,2,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+718,44,Male,Single,Sales,Manager,5,Travel_Rarely,No,19999.0,3.0,0,19,1,2,3,0,36-45,2-4 yrs,14K+,0,0
+719,38,Male,Married,Research & Development,Healthcare Representative,3,Non-Travel,Yes,10576.0,3.0,0,17,2,2,4,0,36-45,2-4 yrs,9K-13.9K,0,0
+720,32,Female,Single,Research & Development,Research Director,5,Non-Travel,No,19999.0,3.0,1,6,2,2,3,0,26-35,2-4 yrs,14K+,0,0
+721,19,Female,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,3071.0,0.0,0,0,1,4,3,1,18-25,0-1 yrs,3K-5.9K,0,0
+722,29,Male,Single,Human Resources,Human Resources,2,Non-Travel,Yes,4599.0,5.0,1,5,1,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+723,40,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,7294.0,3.0,0,10,3,2,4,0,36-45,2-4 yrs,6K-8.9K,0,0
+724,41,Female,Divorced,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,5168.0,1.0,0,13,4,1,4,1,36-45,0-1 yrs,3K-5.9K,0,0
+725,38,Male,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,4587.0,3.0,2,15,1,3,3,1,36-45,2-4 yrs,3K-5.9K,0,0
+726,28,Male,Single,Sales,Sales Representative,1,Travel_Frequently,Yes,3162.0,3.0,0,4,2,1,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+727,23,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,8055.0,1.0,1,1,2,1,3,0,18-25,0-1 yrs,6K-8.9K,0,0
+728,26,Female,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,No,3999.0,3.0,0,3,1,2,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+729,41,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,9303.0,0.0,0,22,1,3,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+730,38,Male,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,5657.0,5.0,2,13,3,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+731,32,Female,Single,Sales,Sales Executive,2,Travel_Rarely,No,6521.0,1.0,1,8,1,1,3,0,26-35,0-1 yrs,6K-8.9K,0,0
+732,36,Male,Divorced,Research & Development,Healthcare Representative,3,Travel_Rarely,No,7869.0,6.0,0,6,2,2,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+733,29,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,3162.0,0.0,0,7,2,2,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+734,23,Female,Divorced,Sales,Sales Executive,1,Travel_Rarely,No,2160.0,3.0,2,3,2,4,3,0,18-25,2-4 yrs,Under 3K,0,0
+735,38,Male,Divorced,Research & Development,Research Director,4,Travel_Rarely,No,11043.0,4.0,1,15,4,2,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+736,34,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,12307.0,3.0,3,10,3,2,4,0,26-35,2-4 yrs,9K-13.9K,0,0
+737,33,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,6375.0,6.0,3,12,4,4,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+738,40,Female,Married,Sales,Sales Executive,1,Travel_Rarely,No,2358.0,8.0,8,8,3,3,3,1,36-45,5-9 yrs,Under 3K,0,0
+739,31,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,3805.0,4.0,0,5,3,4,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+740,31,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,5699.0,6.0,6,6,2,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+741,36,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,No,6622.0,7.0,0,12,1,4,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+742,25,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,4942.0,4.0,0,4,2,1,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+743,41,Female,Married,Sales,Manager,3,Travel_Frequently,No,4961.0,4.0,4,18,3,2,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+744,31,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,2823.0,4.0,4,11,2,3,3,0,26-35,2-4 yrs,Under 3K,0,0
+745,32,Male,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,4993.0,7.0,7,13,2,3,3,1,26-35,5-9 yrs,3K-5.9K,0,0
+746,40,Male,Single,Research & Development,Manufacturing Director,3,Travel_Frequently,No,8075.0,1.0,1,8,3,1,3,1,36-45,0-1 yrs,6K-8.9K,0,0
+747,47,Male,Married,Research & Development,Healthcare Representative,1,Travel_Rarely,Yes,2283.0,1.0,0,27,3,3,3,0,46-55,0-1 yrs,Under 3K,0,0
+748,47,Female,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,7944.0,2.0,1,11,1,2,3,0,46-55,2-4 yrs,6K-8.9K,0,0
+749,43,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,4441.0,1.0,1,16,2,3,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+750,31,Male,Married,Sales,Sales Executive,1,Travel_Rarely,No,2142.0,4.0,0,6,3,3,3,0,26-35,2-4 yrs,Under 3K,0,0
+751,25,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3266.0,6.0,1,6,1,2,3,0,18-25,5-9 yrs,3K-5.9K,0,0
+752,38,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,Yes,4663.0,11.0,0,12,4,1,3,1,36-45,10-19 yrs,3K-5.9K,0,0
+753,31,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2318.0,1.0,1,4,2,1,4,0,26-35,0-1 yrs,Under 3K,0,0
+754,42,Male,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,No,13063.0,1.0,1,17,2,4,4,0,36-45,0-1 yrs,9K-13.9K,0,0
+755,47,Male,Single,Research & Development,Research Scientist,3,Travel_Rarely,No,7883.0,4.0,2,21,2,2,3,0,46-55,2-4 yrs,6K-8.9K,0,0
+756,27,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3702.0,3.0,2,3,4,2,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+757,37,Male,Single,Research & Development,Healthcare Representative,2,Non-Travel,No,4992.0,2.0,2,13,3,2,4,0,36-45,2-4 yrs,3K-5.9K,0,0
+758,46,Female,Married,Sales,Manager,4,Travel_Rarely,No,15610.0,12.0,1,12,1,2,3,0,46-55,10-19 yrs,14K+,0,0
+759,35,Male,Divorced,Research & Development,Research Scientist,1,Travel_Frequently,No,3229.0,6.0,0,10,3,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+760,42,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2235.0,1.0,1,8,2,3,3,0,36-45,0-1 yrs,Under 3K,0,0
+761,34,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3484.0,5.0,0,12,4,2,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+762,39,Male,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,No,6032.0,4.0,3,12,3,3,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+763,22,Female,Single,Sales,Sales Representative,1,Travel_Frequently,No,2294.0,3.0,2,3,3,2,3,1,18-25,2-4 yrs,Under 3K,0,0
+764,57,Female,Divorced,Research & Development,Research Director,5,Travel_Rarely,Yes,18315.0,12.0,7,15,4,1,3,0,56+,10-19 yrs,14K+,0,0
+765,29,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,11579.0,4.0,1,5,3,2,3,0,26-35,2-4 yrs,9K-13.9K,0,0
+766,55,Male,Single,Research & Development,Research Director,4,Travel_Frequently,No,16672.0,5.0,1,26,1,3,4,0,46-55,5-9 yrs,14K+,0,0
+767,37,Female,Divorced,Sales,Sales Executive,2,Non-Travel,No,3849.0,3.0,2,11,1,4,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+768,39,Female,Single,Research & Development,Research Scientist,2,Non-Travel,No,4333.0,2.0,0,14,1,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+769,37,Male,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2730.0,11.0,3,18,1,4,3,0,36-45,10-19 yrs,Under 3K,0,0
+770,39,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,8764.0,0.0,0,7,4,1,3,1,36-45,0-1 yrs,6K-8.9K,0,0
+771,27,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3223.0,3.0,3,3,2,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+772,49,Male,Single,Sales,Sales Executive,2,Non-Travel,No,6577.0,4.0,4,27,2,3,3,0,46-55,2-4 yrs,6K-8.9K,0,0
+773,33,Female,Divorced,Sales,Sales Executive,1,Non-Travel,No,2530.0,0.0,0,6,1,2,3,0,26-35,0-1 yrs,Under 3K,0,0
+774,27,Male,Married,Human Resources,Manager,3,Travel_Rarely,No,8223.0,3.0,0,4,4,4,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+775,40,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,6640.0,11.0,2,12,3,3,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+776,40,Female,Single,Sales,Sales Executive,2,Travel_Frequently,No,4714.0,1.0,1,7,3,3,4,0,36-45,0-1 yrs,3K-5.9K,0,0
+777,41,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,5958.0,9.0,0,9,2,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+778,45,Female,Single,Research & Development,Manager,5,Travel_Rarely,No,19999.0,8.0,2,8,4,2,3,0,36-45,5-9 yrs,14K+,0,0
+779,36,Female,Divorced,Sales,Sales Representative,2,Travel_Rarely,No,3812.0,9.0,5,14,1,4,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+780,34,Female,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,7810.0,8.0,1,8,2,3,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+781,44,Female,Married,Research & Development,Research Director,4,Travel_Rarely,Yes,17838.0,2.0,2,15,1,3,3,0,36-45,2-4 yrs,14K+,0,0
+782,26,Male,Married,Sales,Sales Executive,2,Travel_Frequently,Yes,6673.0,4.0,0,4,3,3,3,1,26-35,2-4 yrs,6K-8.9K,0,0
+783,27,Male,Single,Human Resources,Human Resources,1,Travel_Rarely,No,3100.0,2.0,2,2,1,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+784,44,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,7713.0,3.0,3,23,3,3,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+785,32,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,3838.0,3.0,3,6,1,4,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+786,42,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,3311.0,8.0,1,8,4,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+787,46,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,9910.0,5.0,1,22,4,4,3,0,46-55,5-9 yrs,9K-13.9K,0,0
+788,35,Male,Married,Research & Development,Research Scientist,1,Travel_Frequently,No,3152.0,8.0,0,8,2,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+789,31,Male,Single,Sales,Sales Representative,1,Travel_Frequently,No,2132.0,9.0,0,11,4,2,3,0,26-35,5-9 yrs,Under 3K,0,0
+790,33,Female,Married,Research & Development,Laboratory Technician,2,Travel_Frequently,No,6785.0,11.0,0,11,3,1,3,0,26-35,10-19 yrs,6K-8.9K,0,0
+791,43,Female,Single,Research & Development,Healthcare Representative,2,Travel_Frequently,No,7603.0,6.0,0,17,3,4,4,0,36-45,5-9 yrs,6K-8.9K,0,0
+792,40,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,1636.0,3.0,1,11,1,3,4,0,36-45,2-4 yrs,Under 3K,0,0
+793,42,Female,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,14184.0,11.0,1,19,2,2,3,0,36-45,10-19 yrs,14K+,0,0
+794,21,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3332.0,0.0,0,0,3,3,4,0,18-25,0-1 yrs,3K-5.9K,0,0
+795,38,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,3630.0,3.0,0,14,2,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+796,35,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,2923.0,4.0,4,6,3,3,3,0,26-35,2-4 yrs,Under 3K,0,0
+797,45,Female,Divorced,Research & Development,Manager,5,Travel_Rarely,Yes,19038.0,2.0,2,10,4,4,3,0,36-45,2-4 yrs,14K+,0,0
+798,32,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,4565.0,4.0,1,9,2,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+799,36,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,4954.0,9.0,1,9,2,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+800,34,Male,Married,Research & Development,Manufacturing Director,2,Travel_Rarely,No,4429.0,0.0,0,9,1,1,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+801,33,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2635.0,8.0,3,12,2,3,4,1,26-35,5-9 yrs,Under 3K,0,0
+802,37,Male,Divorced,Research & Development,Manager,4,Travel_Rarely,No,19999.0,3.0,2,9,3,1,3,0,36-45,2-4 yrs,14K+,0,0
+803,39,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,5097.0,15.0,2,15,1,3,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+804,33,Female,Divorced,Research & Development,Research Scientist,1,Travel_Frequently,No,3327.0,2.0,2,5,3,3,4,1,26-35,2-4 yrs,3K-5.9K,0,0
+805,34,Male,Single,Sales,Sales Executive,2,Travel_Rarely,Yes,6855.0,4.0,1,7,3,3,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+806,33,Male,Single,Human Resources,Human Resources,2,Travel_Rarely,No,5467.0,7.0,0,7,1,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+807,42,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,1991.0,7.0,0,11,3,4,3,0,36-45,5-9 yrs,Under 3K,0,0
+808,41,Female,Married,Research & Development,Research Director,5,Travel_Rarely,No,19999.0,10.0,2,10,4,3,3,0,36-45,10-19 yrs,14K+,0,0
+809,51,Female,Married,Research & Development,Research Director,4,Travel_Rarely,No,13481.0,0.0,0,10,1,3,4,0,46-55,0-1 yrs,9K-13.9K,0,0
+810,35,Male,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,7040.0,9.0,0,12,4,3,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+811,27,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2060.0,1.0,0,6,4,3,3,0,26-35,0-1 yrs,Under 3K,0,0
+812,34,Male,Single,Human Resources,Manager,3,Travel_Rarely,No,12570.0,4.0,0,13,4,2,3,0,26-35,2-4 yrs,9K-13.9K,0,0
+813,38,Male,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,3846.0,11.0,0,11,3,2,3,1,36-45,10-19 yrs,3K-5.9K,0,0
+814,34,Female,Married,Research & Development,Manufacturing Director,3,Travel_Frequently,Yes,13134.0,0.0,0,10,2,4,3,0,26-35,0-1 yrs,9K-13.9K,0,0
+815,46,Female,Married,Research & Development,Research Scientist,2,Non-Travel,No,6384.0,5.0,0,15,2,3,3,0,46-55,5-9 yrs,6K-8.9K,0,0
+816,35,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,9289.0,1.0,0,10,3,3,4,0,26-35,0-1 yrs,9K-13.9K,0,0
+817,32,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,4086.0,6.0,0,6,4,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+818,42,Female,Single,Research & Development,Laboratory Technician,2,Non-Travel,No,3138.0,11.0,1,11,1,3,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+819,40,Male,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,Yes,19999.0,2.0,1,16,3,1,3,0,36-45,2-4 yrs,14K+,0,0
+820,27,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,2630.0,5.0,1,5,3,3,3,1,26-35,5-9 yrs,Under 3K,0,0
+821,34,Female,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,12679.0,7.0,0,12,4,2,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+822,41,Female,Divorced,Research & Development,Manufacturing Director,3,Non-Travel,Yes,8094.0,11.0,2,15,1,4,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+823,44,Female,Married,Human Resources,Manager,5,Travel_Rarely,No,16091.0,9.0,0,10,3,4,3,0,36-45,5-9 yrs,14K+,0,0
+824,43,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,5386.0,7.0,2,7,3,3,4,1,36-45,5-9 yrs,3K-5.9K,0,0
+825,47,Male,Divorced,Research & Development,Manager,5,Travel_Rarely,Yes,19999.0,2.0,0,24,3,4,3,0,46-55,2-4 yrs,14K+,0,0
+826,34,Female,Married,Sales,Sales Representative,2,Non-Travel,Yes,6430.0,6.0,1,6,2,2,3,1,26-35,5-9 yrs,6K-8.9K,0,0
+827,28,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,6131.0,5.0,0,5,4,3,4,0,26-35,5-9 yrs,6K-8.9K,0,0
+828,34,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3114.0,0.0,0,7,2,3,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+829,34,Male,Single,Sales,Sales Executive,1,Travel_Frequently,No,2872.0,9.0,1,14,4,1,3,0,26-35,5-9 yrs,Under 3K,0,0
+830,47,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,3161.0,0.0,0,24,4,2,4,0,46-55,0-1 yrs,3K-5.9K,0,0
+831,40,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,No,6809.0,7.0,0,7,1,3,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+832,25,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3081.0,2.0,0,2,2,4,3,1,18-25,2-4 yrs,3K-5.9K,0,0
+833,40,Male,Single,Research & Development,Manufacturing Director,4,Travel_Rarely,No,17186.0,3.0,1,16,3,1,3,0,36-45,2-4 yrs,14K+,0,0
+834,32,Male,Single,Human Resources,Human Resources,2,Travel_Frequently,No,5632.0,4.0,1,4,3,2,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+835,43,Female,Single,Sales,Manager,4,Travel_Rarely,No,13054.0,8.0,6,11,1,3,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+836,30,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2504.0,1.0,1,11,1,2,3,1,26-35,0-1 yrs,Under 3K,0,0
+837,45,Male,Single,Research & Development,Healthcare Representative,3,Travel_Frequently,Yes,8663.0,1.0,1,10,3,1,3,0,36-45,0-1 yrs,6K-8.9K,0,0
+838,35,Male,Divorced,Sales,Sales Executive,4,Travel_Rarely,No,13990.0,4.0,3,7,3,2,3,0,26-35,2-4 yrs,9K-13.9K,0,0
+839,25,Female,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,10162.0,3.0,1,3,3,4,3,0,18-25,2-4 yrs,9K-13.9K,0,0
+840,29,Female,Divorced,Sales,Sales Executive,2,Travel_Frequently,No,3616.0,0.0,0,9,2,1,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+841,43,Female,Married,Research & Development,Research Director,4,Travel_Rarely,No,17516.0,3.0,3,19,3,4,3,0,36-45,2-4 yrs,14K+,0,0
+842,39,Female,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,No,4413.0,11.0,1,19,3,1,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+843,38,Female,Single,Sales,Sales Executive,2,Travel_Rarely,No,4708.0,4.0,2,17,3,4,3,1,36-45,2-4 yrs,3K-5.9K,0,0
+844,21,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,Yes,5781.0,0.0,0,1,2,4,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+845,40,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,10416.0,3.0,2,13,1,1,4,0,36-45,2-4 yrs,9K-13.9K,0,0
+846,31,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3207.0,2.0,0,7,2,3,4,1,26-35,2-4 yrs,3K-5.9K,0,0
+847,18,Male,Divorced,Research & Development,Laboratory Technician,2,Travel_Frequently,No,5399.0,0.0,0,0,2,4,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+848,41,Female,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3467.0,7.0,1,14,2,1,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+849,30,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4926.0,1.0,1,10,3,4,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+850,37,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,No,9514.0,8.0,2,13,4,1,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+851,32,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,2097.0,9.0,0,9,2,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+852,35,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3491.0,3.0,0,7,3,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+853,41,Female,Single,Sales,Sales Executive,2,Travel_Rarely,No,3876.0,1.0,1,10,1,3,3,1,36-45,0-1 yrs,3K-5.9K,0,0
+854,40,Female,Married,Research & Development,Manager,3,Travel_Frequently,No,10958.0,6.0,3,11,3,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+855,37,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2640.0,7.0,1,14,2,2,4,0,36-45,5-9 yrs,Under 3K,0,0
+856,36,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,3968.0,8.0,1,8,1,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+857,27,Female,Married,Research & Development,Laboratory Technician,1,Non-Travel,No,1902.0,3.0,2,6,4,1,3,1,26-35,2-4 yrs,Under 3K,0,0
+858,42,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,5559.0,5.0,0,21,1,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+859,34,Female,Divorced,Research & Development,Healthcare Representative,2,Travel_Rarely,No,6170.0,5.0,0,5,3,3,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+860,40,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2159.0,4.0,3,15,2,4,3,0,36-45,2-4 yrs,Under 3K,0,0
+861,43,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4080.0,4.0,1,14,2,2,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+862,40,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,3560.0,4.0,3,20,2,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+863,37,Female,Married,Sales,Sales Representative,1,Travel_Rarely,Yes,2794.0,3.0,0,12,4,3,4,1,36-45,2-4 yrs,Under 3K,0,0
+864,50,Male,Married,Sales,Sales Executive,3,Non-Travel,No,9936.0,11.0,1,12,2,2,3,0,46-55,10-19 yrs,9K-13.9K,0,0
+865,36,Male,Single,Sales,Sales Representative,1,Travel_Frequently,Yes,3418.0,0.0,0,11,4,2,3,1,36-45,0-1 yrs,3K-5.9K,0,0
+866,42,Male,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4740.0,2.0,0,21,1,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+867,45,Male,Married,Research & Development,Manager,4,Travel_Frequently,No,14384.0,10.0,2,10,1,3,4,0,36-45,10-19 yrs,14K+,0,0
+868,33,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,1950.0,3.0,0,5,4,2,3,0,26-35,2-4 yrs,Under 3K,0,0
+869,30,Female,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,4884.0,6.0,5,9,4,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+870,55,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,9343.0,17.0,2,33,1,3,3,0,46-55,10-19 yrs,9K-13.9K,0,0
+871,34,Male,Divorced,Research & Development,Research Scientist,1,Travel_Frequently,No,2303.0,5.0,1,5,1,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+872,42,Male,Married,Research & Development,Research Director,3,Travel_Rarely,No,8895.0,9.0,0,17,1,3,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+873,40,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,No,12110.0,6.0,2,21,4,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+874,21,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2335.0,0.0,0,0,4,4,3,0,18-25,0-1 yrs,Under 3K,0,0
+875,47,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,3116.0,3.0,2,14,3,2,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+876,28,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4166.0,3.0,1,4,4,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+877,39,Male,Married,Sales,Sales Executive,3,Travel_Rarely,Yes,10715.0,3.0,1,9,1,3,4,0,36-45,2-4 yrs,9K-13.9K,0,0
+878,29,Female,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,2378.0,1.0,1,10,4,2,3,1,26-35,0-1 yrs,Under 3K,0,0
+879,22,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,2625.0,1.0,0,1,2,3,3,1,18-25,0-1 yrs,Under 3K,0,0
+880,25,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4007.0,6.0,0,6,3,3,4,0,18-25,5-9 yrs,3K-5.9K,0,0
+881,41,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,4251.0,4.0,1,6,3,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+882,38,Female,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,8898.0,15.0,0,15,4,4,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+883,38,Male,Divorced,Human Resources,Human Resources,2,Travel_Rarely,No,5815.0,13.0,6,13,2,3,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+884,37,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,7012.0,11.0,0,14,1,2,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+885,27,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2342.0,5.0,0,8,2,3,3,0,26-35,5-9 yrs,Under 3K,0,0
+886,28,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,6597.0,5.0,1,5,2,3,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+887,34,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3119.0,11.0,0,11,1,3,3,1,26-35,10-19 yrs,3K-5.9K,0,0
+888,39,Male,Married,Sales,Manager,4,Travel_Rarely,Yes,9965.0,4.0,2,16,3,1,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+889,33,Male,Single,Sales,Sales Executive,3,Travel_Frequently,No,7132.0,7.0,1,7,4,4,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+890,41,Male,Single,Sales,Sales Executive,2,Travel_Rarely,Yes,7398.0,4.0,1,22,3,2,3,1,36-45,2-4 yrs,6K-8.9K,0,0
+891,37,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3541.0,11.0,1,17,2,3,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+892,34,Male,Married,Sales,Sales Executive,1,Travel_Frequently,No,3720.0,5.0,1,15,1,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+893,49,Female,Single,Sales,Sales Executive,4,Travel_Frequently,Yes,14034.0,5.0,1,18,2,3,3,0,46-55,5-9 yrs,14K+,0,0
+894,39,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2957.0,2.0,2,10,4,3,3,1,36-45,2-4 yrs,Under 3K,0,0
+895,18,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,2698.0,0.0,0,0,2,4,3,0,18-25,0-1 yrs,Under 3K,0,0
+896,20,Male,Married,Human Resources,Human Resources,2,Travel_Frequently,Yes,5348.0,1.0,1,1,2,3,3,1,18-25,0-1 yrs,3K-5.9K,0,0
+897,35,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Frequently,Yes,9798.0,9.0,3,11,4,2,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+898,46,Male,Single,Research & Development,Research Scientist,1,Travel_Frequently,No,3455.0,3.0,1,22,1,3,3,1,46-55,2-4 yrs,3K-5.9K,0,0
+899,45,Male,Divorced,Human Resources,Human Resources,1,Travel_Frequently,No,2576.0,5.0,2,20,4,1,3,0,36-45,5-9 yrs,Under 3K,0,0
+900,35,Male,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,1579.0,4.0,1,13,4,4,3,1,26-35,2-4 yrs,Under 3K,0,0
+901,54,Female,Single,Sales,Sales Representative,1,Travel_Frequently,Yes,3293.0,10.0,1,20,3,2,4,1,46-55,10-19 yrs,3K-5.9K,0,0
+902,39,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,5896.0,1.0,0,12,3,3,4,0,36-45,0-1 yrs,3K-5.9K,0,0
+903,28,Male,Married,Human Resources,Human Resources,3,Travel_Frequently,No,12467.0,7.0,1,8,2,1,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+904,30,Male,Single,Sales,Sales Representative,2,Travel_Rarely,Yes,5346.0,10.0,1,10,1,3,3,1,26-35,10-19 yrs,3K-5.9K,0,0
+905,23,Male,Divorced,Sales,Manager,3,Non-Travel,No,8164.0,1.0,1,2,4,3,3,0,18-25,0-1 yrs,6K-8.9K,0,0
+906,38,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,10323.0,5.0,1,7,1,1,4,0,36-45,5-9 yrs,9K-13.9K,0,0
+907,53,Female,Divorced,Sales,Sales Executive,3,Non-Travel,No,11344.0,4.0,4,34,3,3,3,0,46-55,2-4 yrs,9K-13.9K,0,0
+908,37,Male,Divorced,Research & Development,Research Scientist,2,Travel_Frequently,No,5536.0,3.0,0,5,2,2,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+909,34,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,14407.0,4.0,0,9,4,3,3,0,26-35,2-4 yrs,14K+,0,0
+910,32,Male,Single,Research & Development,Laboratory Technician,2,Travel_Frequently,Yes,5638.0,7.0,1,12,3,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+911,47,Female,Married,Research & Development,Research Director,5,Travel_Rarely,Yes,15740.0,3.0,0,10,3,2,3,0,46-55,2-4 yrs,14K+,0,0
+912,57,Male,Married,Research & Development,Research Director,5,Travel_Frequently,No,15308.0,11.0,1,17,3,3,3,0,56+,10-19 yrs,14K+,0,0
+913,30,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,5067.0,4.0,3,9,3,4,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+914,39,Female,Married,Sales,Sales Executive,3,Travel_Frequently,No,12017.0,6.0,2,6,3,1,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+915,51,Male,Married,Research & Development,Research Scientist,3,Travel_Rarely,Yes,8118.0,3.0,1,18,2,1,3,0,46-55,2-4 yrs,6K-8.9K,0,0
+916,38,Male,Single,Sales,Sales Executive,1,Non-Travel,No,3344.0,10.0,0,12,1,3,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+917,34,Male,Divorced,Research & Development,Research Scientist,2,Travel_Frequently,Yes,4438.0,1.0,0,5,2,3,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+918,29,Male,Married,Research & Development,Healthcare Representative,2,Travel_Frequently,Yes,5851.0,7.0,0,9,3,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+919,47,Female,Single,Research & Development,Healthcare Representative,4,Travel_Rarely,Yes,19999.0,1.0,1,26,4,4,3,0,46-55,0-1 yrs,14K+,0,0
+920,23,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2069.0,4.0,0,4,3,1,3,0,18-25,2-4 yrs,Under 3K,0,0
+921,45,Male,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,4603.0,13.0,0,16,3,4,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+922,39,Female,Single,Sales,Sales Executive,3,Travel_Rarely,Yes,9478.0,6.0,0,19,1,2,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+923,28,Female,Married,Research & Development,Healthcare Representative,2,Travel_Frequently,Yes,5472.0,0.0,0,7,3,3,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+924,23,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,1947.0,2.0,2,2,3,3,3,1,18-25,2-4 yrs,Under 3K,0,0
+925,38,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2959.0,8.0,0,11,1,4,3,0,36-45,5-9 yrs,Under 3K,0,0
+926,32,Female,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,4723.0,6.0,0,10,2,1,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+927,29,Female,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,7162.0,7.0,1,7,4,4,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+928,41,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,Yes,5583.0,1.0,1,20,2,1,3,1,36-45,0-1 yrs,3K-5.9K,0,0
+929,39,Male,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,5406.0,13.0,0,13,4,2,4,0,36-45,10-19 yrs,3K-5.9K,0,0
+930,31,Female,Divorced,Sales,Sales Executive,2,Non-Travel,Yes,4604.0,9.0,1,9,4,1,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+931,47,Female,Single,Sales,Sales Executive,4,Non-Travel,No,16005.0,10.0,0,10,3,1,3,0,46-55,10-19 yrs,14K+,0,0
+932,28,Female,Divorced,Sales,Sales Executive,3,Travel_Frequently,Yes,12811.0,7.0,2,9,2,3,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+933,22,Male,Divorced,Human Resources,Human Resources,1,Travel_Rarely,No,3728.0,2.0,0,2,1,3,3,1,18-25,2-4 yrs,3K-5.9K,0,0
+934,39,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,3910.0,1.0,1,16,4,1,3,1,36-45,0-1 yrs,3K-5.9K,0,0
+935,40,Male,Divorced,Research & Development,Healthcare Representative,3,Travel_Rarely,No,8757.0,3.0,1,19,1,3,4,0,36-45,2-4 yrs,6K-8.9K,0,0
+936,24,Female,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2396.0,4.0,4,4,2,1,3,1,18-25,2-4 yrs,Under 3K,0,0
+937,42,Male,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,6871.0,16.0,0,20,3,3,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+938,49,Male,Married,Sales,Sales Executive,3,Travel_Rarely,Yes,10943.0,8.0,0,25,3,1,3,0,46-55,5-9 yrs,9K-13.9K,0,0
+939,31,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,7056.0,3.0,3,4,4,1,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+940,45,Male,Single,Sales,Sales Executive,3,Travel_Frequently,No,5959.0,9.0,2,20,4,3,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+941,31,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,8224.0,3.0,0,3,2,4,3,0,26-35,2-4 yrs,6K-8.9K,1,0
+942,39,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,4259.0,2.0,0,12,3,4,4,0,36-45,2-4 yrs,3K-5.9K,0,0
+943,44,Male,Single,Research & Development,Research Director,4,Travel_Rarely,Yes,19999.0,5.0,5,17,1,4,3,0,36-45,5-9 yrs,14K+,0,0
+944,35,Female,Divorced,Research & Development,Research Director,4,Travel_Frequently,No,11451.0,0.0,0,8,1,4,3,0,26-35,0-1 yrs,9K-13.9K,0,0
+945,33,Female,Married,Human Resources,Human Resources,1,Travel_Rarely,No,3422.0,0.0,0,13,4,1,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+946,29,Male,Single,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4589.0,6.0,2,6,3,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+947,39,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,4566.0,4.0,0,10,3,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+948,26,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,4096.0,3.0,1,5,3,4,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+949,30,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2523.0,1.0,1,4,4,2,3,0,26-35,0-1 yrs,Under 3K,0,0
+950,36,Male,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,4903.0,5.0,4,7,2,1,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+951,49,Male,Single,Research & Development,Manager,4,Travel_Rarely,No,13353.0,13.0,7,22,3,4,3,0,46-55,10-19 yrs,9K-13.9K,0,0
+952,52,Male,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,Yes,15555.0,0.0,0,17,3,4,3,0,46-55,0-1 yrs,14K+,0,0
+953,37,Male,Married,Sales,Sales Executive,3,Non-Travel,Yes,7904.0,0.0,0,17,3,2,3,0,36-45,0-1 yrs,6K-8.9K,0,0
+954,30,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2234.0,2.0,0,9,4,3,3,1,26-35,2-4 yrs,Under 3K,0,0
+955,36,Female,Married,Research & Development,Healthcare Representative,4,Travel_Frequently,No,15118.0,14.0,0,14,3,1,3,0,36-45,10-19 yrs,14K+,0,0
+956,36,Female,Married,Sales,Sales Representative,1,Travel_Rarely,No,3043.0,7.0,2,7,3,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+957,30,Female,Divorced,Research & Development,Research Scientist,1,Travel_Frequently,Yes,3435.0,7.0,0,7,1,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+958,29,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3180.0,4.0,1,10,3,4,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+959,51,Male,Married,Research & Development,Research Director,5,Travel_Rarely,Yes,19999.0,6.0,6,22,3,2,3,0,46-55,5-9 yrs,14K+,0,0
+960,38,Male,Single,Sales,Sales Representative,1,Travel_Rarely,Yes,3362.0,8.0,0,13,4,4,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+961,26,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,6722.0,1.0,1,2,1,3,3,0,26-35,0-1 yrs,6K-8.9K,0,0
+962,49,Female,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,4781.0,3.0,0,29,2,2,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+963,34,Male,Married,Research & Development,Research Director,3,Travel_Frequently,Yes,10746.0,1.0,0,12,3,3,3,0,26-35,0-1 yrs,9K-13.9K,0,0
+964,40,Female,Divorced,Research & Development,Research Scientist,2,Travel_Frequently,No,5236.0,5.0,1,7,1,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+965,42,Male,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,8658.0,1.0,1,11,4,1,3,0,36-45,0-1 yrs,6K-8.9K,0,0
+966,35,Female,Single,Sales,Sales Executive,3,Travel_Rarely,Yes,9207.0,6.0,0,15,3,2,4,0,26-35,5-9 yrs,9K-13.9K,0,0
+967,36,Male,Married,Research & Development,Laboratory Technician,2,Travel_Frequently,No,6160.0,3.0,1,17,4,4,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+968,45,Male,Divorced,Sales,Sales Executive,3,Travel_Frequently,Yes,10006.0,4.0,2,16,3,2,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+969,41,Female,Married,Sales,Manager,4,Travel_Rarely,No,19999.0,2.0,1,12,2,1,4,0,36-45,2-4 yrs,14K+,0,0
+970,31,Female,Divorced,Sales,Sales Representative,1,Travel_Rarely,No,3002.0,5.0,0,5,4,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+971,27,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,5771.0,0.0,0,2,2,3,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+972,34,Female,Married,Sales,Sales Executive,3,Travel_Frequently,No,9448.0,5.0,3,10,3,3,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+973,40,Male,Single,Sales,Sales Executive,3,Travel_Rarely,Yes,10426.0,12.0,2,16,3,3,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+974,47,Female,Single,Research & Development,Research Director,5,Travel_Frequently,No,14599.0,9.0,2,16,4,4,3,0,46-55,5-9 yrs,14K+,0,0
+975,41,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,11874.0,4.0,1,14,4,2,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+976,38,Male,Single,Sales,Sales Representative,1,Travel_Rarely,Yes,1878.0,4.0,4,19,4,4,3,1,36-45,2-4 yrs,Under 3K,0,0
+977,30,Female,Married,Research & Development,Manufacturing Director,2,Travel_Rarely,No,7903.0,0.0,0,5,2,2,3,0,26-35,0-1 yrs,6K-8.9K,0,0
+978,30,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3419.0,3.0,0,7,1,2,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+979,23,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2791.0,2.0,2,4,1,2,3,0,18-25,2-4 yrs,Under 3K,0,0
+980,40,Female,Divorced,Sales,Sales Executive,2,Travel_Frequently,No,5673.0,7.0,0,9,1,1,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+981,32,Male,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,No,5098.0,5.0,4,13,1,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+982,40,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,5924.0,1.0,1,11,3,3,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+983,41,Male,Single,Human Resources,Human Resources,2,Travel_Rarely,No,5733.0,7.0,0,17,3,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+984,32,Male,Married,Research & Development,Laboratory Technician,2,Travel_Frequently,No,3372.0,5.0,3,5,3,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+985,37,Male,Divorced,Research & Development,Manufacturing Director,4,Travel_Rarely,No,10409.0,8.0,2,9,2,1,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+986,60,Male,Single,Research & Development,Manager,5,Travel_Rarely,No,19999.0,1.0,1,37,2,3,3,0,56+,0-1 yrs,14K+,0,0
+987,54,Male,Single,Sales,Sales Executive,3,Travel_Rarely,Yes,8705.0,2.0,1,17,4,3,3,0,46-55,2-4 yrs,6K-8.9K,0,0
+988,40,Male,Single,Research & Development,Research Director,5,Travel_Rarely,No,19999.0,7.0,6,18,3,3,3,0,36-45,5-9 yrs,14K+,0,0
+989,31,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3312.0,1.0,1,4,3,2,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+990,25,Male,Married,Sales,Sales Representative,1,Travel_Rarely,Yes,4014.0,2.0,2,5,2,4,3,1,18-25,2-4 yrs,3K-5.9K,0,0
+991,50,Male,Divorced,Research & Development,Manager,4,Travel_Rarely,Yes,12353.0,7.0,1,25,3,1,4,0,46-55,5-9 yrs,9K-13.9K,0,0
+992,30,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,3333.0,4.0,1,4,3,2,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+993,49,Male,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,4967.0,9.0,0,27,3,1,3,1,46-55,5-9 yrs,3K-5.9K,0,0
+994,38,Male,Divorced,Research & Development,Research Director,3,Travel_Rarely,No,17318.0,1.0,0,11,1,1,3,0,36-45,0-1 yrs,14K+,1,0
+995,23,Male,Divorced,Research & Development,Research Scientist,1,Non-Travel,No,2668.0,1.0,1,2,1,1,3,0,18-25,0-1 yrs,Under 3K,0,0
+996,48,Female,Single,Research & Development,Research Director,3,Travel_Frequently,Yes,11795.0,4.0,1,26,1,2,3,0,46-55,2-4 yrs,9K-13.9K,0,0
+997,40,Female,Single,Research & Development,Research Director,5,Travel_Rarely,No,19999.0,4.0,2,13,2,3,3,0,36-45,2-4 yrs,14K+,0,0
+998,28,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2621.0,4.0,0,7,3,1,3,1,26-35,2-4 yrs,Under 3K,0,0
+999,34,Male,Married,Research & Development,Research Scientist,1,Travel_Frequently,Yes,2507.0,2.0,0,6,1,3,4,1,26-35,2-4 yrs,Under 3K,0,0
+1000,36,Male,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,No,4659.0,6.0,1,12,2,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1001,41,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,3366.0,7.0,5,9,3,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1002,28,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3317.0,3.0,1,4,4,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1003,31,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,4160.0,4.0,0,6,4,1,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+1004,35,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2871.0,2.0,0,10,4,2,3,0,26-35,2-4 yrs,Under 3K,0,0
+1005,29,Male,Divorced,Research & Development,Research Scientist,2,Travel_Frequently,No,4661.0,2.0,2,8,4,3,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1006,32,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3653.0,3.0,3,11,3,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1007,30,Female,Married,Sales,Sales Representative,1,Travel_Rarely,Yes,3632.0,2.0,2,4,4,4,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+1008,42,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,4549.0,5.0,0,16,2,2,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+1009,35,Female,Married,Research & Development,Laboratory Technician,2,Non-Travel,No,5896.0,4.0,4,9,2,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1010,33,Female,Married,Human Resources,Human Resources,2,Travel_Rarely,No,8129.0,3.0,0,7,4,4,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+1011,20,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2765.0,1.0,0,1,4,3,3,0,18-25,0-1 yrs,Under 3K,0,0
+1012,46,Male,Single,Sales,Manager,5,Travel_Rarely,No,19999.0,2.0,2,13,2,4,3,0,46-55,2-4 yrs,14K+,0,0
+1013,45,Female,Married,Sales,Sales Representative,3,Travel_Rarely,No,6195.0,8.0,1,26,3,3,4,0,36-45,5-9 yrs,6K-8.9K,0,0
+1014,47,Female,Married,Sales,Manager,4,Travel_Rarely,No,14017.0,10.0,1,13,2,4,3,0,46-55,10-19 yrs,14K+,0,0
+1015,42,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,7154.0,6.0,2,18,2,1,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1016,41,Female,Married,Research & Development,Manager,4,Travel_Rarely,Yes,12315.0,3.0,2,8,1,4,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+1017,44,Male,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,13967.0,8.0,1,10,1,2,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1018,52,Female,Married,Research & Development,Research Scientist,3,Travel_Rarely,No,9209.0,2.0,2,14,4,2,3,0,46-55,2-4 yrs,9K-13.9K,0,0
+1019,41,Female,Divorced,Research & Development,Laboratory Technician,1,Non-Travel,Yes,3556.0,11.0,0,11,2,4,3,1,36-45,10-19 yrs,3K-5.9K,0,0
+1020,28,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,4547.0,5.0,4,5,1,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1021,30,Female,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,No,12572.0,1.0,1,7,1,4,3,0,26-35,0-1 yrs,9K-13.9K,0,0
+1022,34,Male,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,5190.0,1.0,1,8,2,3,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+1023,32,Male,Single,Sales,Sales Executive,2,Travel_Rarely,Yes,5162.0,6.0,4,6,3,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1024,41,Female,Divorced,Sales,Manager,5,Travel_Frequently,No,19853.0,3.0,3,17,1,2,4,0,36-45,2-4 yrs,14K+,0,0
+1025,30,Male,Married,Research & Development,Manager,5,Non-Travel,No,12665.0,5.0,1,5,2,3,4,0,26-35,5-9 yrs,9K-13.9K,0,0
+1026,22,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2818.0,2.0,0,2,3,4,3,0,18-25,2-4 yrs,Under 3K,0,0
+1027,31,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2936.0,3.0,1,4,4,2,3,0,26-35,2-4 yrs,Under 3K,0,0
+1028,44,Male,Single,Research & Development,Manager,4,Travel_Frequently,No,9463.0,4.0,2,13,2,4,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+1029,40,Female,Single,Sales,Sales Executive,3,Travel_Frequently,No,9393.0,7.0,1,16,3,3,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1030,45,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4741.0,9.0,3,10,4,4,3,0,36-45,5-9 yrs,3K-5.9K,1,0
+1031,42,Female,Married,Research & Development,Manager,4,Travel_Rarely,No,15137.0,4.0,3,11,3,2,3,0,36-45,2-4 yrs,14K+,0,0
+1032,38,Male,Married,Research & Development,Manager,4,Travel_Rarely,No,15904.0,2.0,2,18,2,1,3,0,36-45,2-4 yrs,14K+,0,0
+1033,26,Female,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4450.0,0.0,0,7,4,2,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+1034,31,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2637.0,5.0,4,5,3,3,3,1,26-35,5-9 yrs,Under 3K,0,0
+1035,44,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,10979.0,3.0,0,17,3,2,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+1036,34,Female,Married,Sales,Sales Representative,2,Travel_Frequently,Yes,5061.0,2.0,1,6,4,1,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+1037,37,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,6749.0,5.0,5,16,4,2,4,0,36-45,5-9 yrs,6K-8.9K,0,0
+1038,41,Male,Divorced,Research & Development,Research Scientist,2,Travel_Frequently,No,4725.0,3.0,0,9,1,3,4,0,36-45,2-4 yrs,3K-5.9K,0,0
+1039,23,Female,Married,Research & Development,Healthcare Representative,2,Non-Travel,No,5743.0,0.0,0,1,3,4,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+1040,46,Male,Single,Research & Development,Manager,4,Travel_Rarely,No,13680.0,4.0,4,27,1,4,3,0,46-55,2-4 yrs,9K-13.9K,0,0
+1041,37,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2462.0,3.0,0,11,3,4,3,0,36-45,2-4 yrs,Under 3K,0,0
+1042,43,Female,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3824.0,5.0,0,24,4,4,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+1043,37,Male,Divorced,Sales,Sales Executive,1,Travel_Frequently,No,3676.0,4.0,3,9,1,3,4,1,36-45,2-4 yrs,3K-5.9K,0,0
+1044,37,Male,Single,Research & Development,Laboratory Technician,2,Travel_Frequently,No,7339.0,12.0,0,16,4,1,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+1045,25,Female,Married,Research & Development,Healthcare Representative,4,Travel_Frequently,No,14417.0,6.0,1,6,4,1,3,0,18-25,5-9 yrs,14K+,0,0
+1046,34,Male,Single,Sales,Sales Executive,2,Travel_Frequently,Yes,4717.0,1.0,1,9,4,2,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+1047,25,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,1900.0,5.0,1,5,1,4,3,0,18-25,5-9 yrs,Under 3K,0,0
+1048,39,Female,Married,Research & Development,Manager,5,Travel_Rarely,Yes,18362.0,6.0,0,6,2,1,3,0,36-45,5-9 yrs,14K+,0,0
+1049,44,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,9066.0,8.0,8,11,2,1,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1050,30,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,4972.0,2.0,1,3,3,4,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+1051,21,Female,Divorced,Research & Development,Manufacturing Director,2,Travel_Rarely,No,5168.0,2.0,1,2,2,1,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+1052,32,Male,Single,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2377.0,2.0,2,13,1,4,4,1,26-35,2-4 yrs,Under 3K,0,0
+1053,53,Male,Married,Research & Development,Research Director,5,Travel_Frequently,No,16308.0,6.0,5,22,1,3,3,0,46-55,5-9 yrs,14K+,0,0
+1054,26,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2287.0,6.0,0,6,2,3,3,0,26-35,5-9 yrs,Under 3K,0,0
+1055,40,Female,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,6704.0,11.0,0,15,4,1,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+1056,23,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,3269.0,1.0,0,2,1,4,3,1,18-25,0-1 yrs,3K-5.9K,0,0
+1057,41,Female,Single,Sales,Sales Executive,3,Travel_Rarely,No,8458.0,10.0,1,17,2,1,4,0,36-45,10-19 yrs,6K-8.9K,0,0
+1058,36,Male,Married,Sales,Sales Representative,1,Travel_Rarely,No,3504.0,2.0,2,10,2,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1059,38,Male,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,No,5435.0,7.0,0,7,1,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1060,45,Male,Divorced,Sales,Sales Representative,1,Travel_Rarely,No,1887.0,1.0,1,9,2,1,3,1,36-45,0-1 yrs,Under 3K,0,0
+1061,31,Male,Single,Sales,Manager,4,Travel_Frequently,No,19619.0,7.0,0,11,4,2,3,0,26-35,5-9 yrs,14K+,0,0
+1062,33,Female,Single,Research & Development,Research Scientist,2,Travel_Frequently,No,3280.0,5.0,2,6,4,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1063,37,Female,Married,Sales,Sales Executive,3,Non-Travel,No,10243.0,6.0,1,17,1,2,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1064,27,Female,Single,Research & Development,Laboratory Technician,1,Non-Travel,No,3450.0,6.0,1,6,3,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1065,40,Male,Married,Research & Development,Manager,3,Travel_Rarely,No,11394.0,8.0,3,9,2,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1066,58,Male,Married,Research & Development,Manufacturing Director,4,Travel_Frequently,No,12768.0,4.0,0,37,1,4,3,0,56+,2-4 yrs,9K-13.9K,0,0
+1067,41,Male,Single,Human Resources,Human Resources,2,Travel_Rarely,No,6331.0,2.0,0,20,1,2,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+1068,38,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,4118.0,2.0,2,9,3,2,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1069,41,Male,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,No,18329.0,3.0,2,13,3,2,3,0,36-45,2-4 yrs,14K+,0,0
+1070,31,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,5384.0,3.0,1,8,4,4,3,0,26-35,2-4 yrs,3K-5.9K,1,0
+1071,44,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4810.0,8.0,2,9,2,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1072,30,Male,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,6864.0,0.0,0,6,3,4,3,0,26-35,0-1 yrs,6K-8.9K,0,0
+1073,41,Female,Single,Research & Development,Research Director,4,Travel_Rarely,No,19397.0,16.0,0,19,3,1,3,0,36-45,10-19 yrs,14K+,0,0
+1074,40,Male,Single,Human Resources,Manager,3,Non-Travel,Yes,13261.0,14.0,0,14,2,1,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+1075,34,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3273.0,1.0,1,8,1,1,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+1076,27,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3432.0,6.0,0,8,4,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1077,31,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,4055.0,4.0,2,4,1,1,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+1078,33,Male,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,12592.0,3.0,1,14,2,3,3,0,26-35,2-4 yrs,9K-13.9K,0,0
+1079,39,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4067.0,16.0,3,16,1,4,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+1080,37,Male,Divorced,Research & Development,Research Scientist,1,Travel_Frequently,No,2610.0,1.0,1,12,3,3,3,0,36-45,0-1 yrs,Under 3K,0,0
+1081,27,Female,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2281.0,5.0,5,5,1,1,3,0,26-35,5-9 yrs,Under 3K,0,0
+1082,49,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,Yes,5336.0,11.0,0,18,1,1,3,0,46-55,10-19 yrs,3K-5.9K,0,0
+1083,32,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,3436.0,8.0,2,8,3,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1084,37,Female,Single,Research & Development,Manufacturing Director,3,Non-Travel,No,13300.0,2.0,0,17,2,4,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+1085,40,Female,Divorced,Research & Development,Research Director,4,Travel_Frequently,No,19999.0,11.0,0,12,4,4,4,0,36-45,10-19 yrs,14K+,0,0
+1086,27,Female,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1718.0,0.0,0,2,2,3,4,1,26-35,0-1 yrs,Under 3K,0,0
+1087,32,Female,Single,Sales,Sales Executive,2,Travel_Rarely,No,3164.0,6.0,0,6,2,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1088,31,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,6306.0,4.0,1,10,1,1,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+1089,41,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,9471.0,10.0,2,17,3,2,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+1090,29,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2603.0,5.0,3,5,4,2,3,0,26-35,5-9 yrs,Under 3K,0,0
+1091,33,Male,Married,Sales,Sales Executive,2,Travel_Frequently,Yes,4794.0,7.0,6,7,1,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1092,30,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,4712.0,7.0,1,9,2,1,3,0,26-35,5-9 yrs,3K-5.9K,1,0
+1093,19,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2591.0,0.0,0,0,2,4,3,1,18-25,0-1 yrs,Under 3K,0,0
+1094,32,Male,Single,Sales,Sales Representative,2,Travel_Rarely,No,4347.0,4.0,2,7,3,2,4,1,26-35,2-4 yrs,3K-5.9K,0,0
+1095,43,Male,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,4425.0,7.0,2,23,4,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1096,53,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,5530.0,5.0,4,18,4,1,3,0,46-55,5-9 yrs,3K-5.9K,0,0
+1097,35,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2018.0,1.0,0,10,4,1,4,0,26-35,0-1 yrs,Under 3K,0,0
+1098,35,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3778.0,0.0,0,13,3,4,4,0,26-35,0-1 yrs,3K-5.9K,0,0
+1099,27,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,5331.0,1.0,1,4,3,4,3,0,26-35,0-1 yrs,3K-5.9K,1,0
+1100,40,Female,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,8288.0,6.0,0,21,3,2,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1101,34,Male,Divorced,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,4850.0,4.0,0,5,2,3,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1102,41,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,3970.0,2.0,2,12,4,4,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1103,32,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2789.0,0.0,0,9,2,2,3,1,26-35,0-1 yrs,Under 3K,0,0
+1104,36,Male,Married,Research & Development,Laboratory Technician,2,Non-Travel,No,6521.0,1.0,1,12,3,1,4,1,36-45,0-1 yrs,6K-8.9K,0,0
+1105,32,Female,Married,Sales,Sales Executive,1,Travel_Rarely,No,2780.0,2.0,2,11,3,4,4,0,26-35,2-4 yrs,Under 3K,0,0
+1106,43,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,No,11030.0,2.0,1,10,3,4,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+1107,50,Male,Single,Research & Development,Research Director,4,Travel_Rarely,No,19510.0,15.0,5,27,3,2,3,0,46-55,10-19 yrs,14K+,0,0
+1108,43,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,Yes,3859.0,4.0,3,8,4,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1109,39,Male,Divorced,Research & Development,Healthcare Representative,2,Non-Travel,No,5406.0,1.0,1,13,4,1,3,1,36-45,0-1 yrs,3K-5.9K,0,0
+1110,50,Male,Married,Research & Development,Research Director,5,Travel_Rarely,No,17321.0,17.0,1,22,3,3,3,0,46-55,10-19 yrs,14K+,0,0
+1111,40,Female,Married,Sales,Manager,5,Travel_Rarely,No,10000.0,9.0,1,10,1,4,3,0,36-45,5-9 yrs,9K-13.9K,1,0
+1112,33,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,10425.0,3.0,3,6,4,2,3,1,26-35,2-4 yrs,9K-13.9K,0,0
+1113,51,Female,Married,Research & Development,Manufacturing Director,5,Travel_Rarely,Yes,19999.0,0.0,0,28,2,4,3,0,46-55,0-1 yrs,14K+,0,0
+1114,39,Female,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,5315.0,7.0,1,17,1,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1115,45,Male,Divorced,Research & Development,Research Director,4,Travel_Rarely,No,17306.0,5.0,0,21,3,1,3,0,36-45,5-9 yrs,14K+,0,0
+1116,39,Male,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,6780.0,4.0,0,14,2,2,3,1,36-45,2-4 yrs,6K-8.9K,0,0
+1117,39,Male,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,8346.0,6.0,2,16,3,3,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1118,45,Male,Married,Sales,Sales Executive,3,Travel_Frequently,Yes,7812.0,4.0,3,15,4,3,3,1,36-45,2-4 yrs,6K-8.9K,0,0
+1119,42,Female,Married,Sales,Sales Executive,2,Travel_Frequently,Yes,4483.0,0.0,0,8,2,3,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+1120,38,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,3912.0,16.0,3,19,4,3,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+1121,43,Male,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,7338.0,10.0,1,10,1,4,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+1122,35,Female,Divorced,Research & Development,Healthcare Representative,3,Travel_Rarely,No,8186.0,8.0,2,11,3,2,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+1123,36,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,5093.0,7.0,7,7,3,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1124,36,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2635.0,3.0,0,14,2,4,3,1,36-45,2-4 yrs,Under 3K,0,0
+1125,41,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,12071.0,2.0,2,11,4,2,4,0,36-45,2-4 yrs,9K-13.9K,0,0
+1126,20,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,Yes,4003.0,1.0,1,1,3,2,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+1127,49,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3288.0,4.0,4,29,2,4,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+1128,36,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2943.0,14.0,0,14,1,1,3,0,36-45,10-19 yrs,Under 3K,0,0
+1129,21,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,3054.0,2.0,1,2,2,3,4,0,18-25,2-4 yrs,3K-5.9K,0,0
+1130,37,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2563.0,1.0,1,13,1,1,3,1,36-45,0-1 yrs,Under 3K,0,0
+1131,39,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,6734.0,5.0,0,11,2,3,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1132,49,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,5512.0,5.0,2,19,1,1,3,0,46-55,5-9 yrs,3K-5.9K,0,0
+1133,32,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3046.0,5.0,5,11,4,4,3,1,26-35,5-9 yrs,3K-5.9K,0,0
+1134,41,Female,Single,Sales,Sales Executive,3,Non-Travel,No,10824.0,5.0,1,11,3,3,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1135,35,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2827.0,2.0,2,5,3,1,3,0,26-35,2-4 yrs,Under 3K,0,0
+1136,36,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2458.0,5.0,0,5,2,3,3,0,36-45,5-9 yrs,Under 3K,0,0
+1137,52,Male,Married,Research & Development,Research Director,5,Travel_Frequently,No,18765.0,4.0,2,17,2,3,3,0,46-55,2-4 yrs,14K+,0,0
+1138,37,Male,Married,Sales,Sales Representative,2,Travel_Rarely,Yes,7890.0,4.0,1,7,2,2,3,1,36-45,2-4 yrs,6K-8.9K,0,0
+1139,24,Male,Single,Research & Development,Laboratory Technician,1,Travel_Frequently,No,1883.0,1.0,1,4,1,2,4,1,18-25,0-1 yrs,Under 3K,0,0
+1140,34,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,4150.0,4.0,0,9,3,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1141,25,Female,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,No,4690.0,6.0,0,6,4,2,3,0,18-25,5-9 yrs,3K-5.9K,1,0
+1142,40,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,10236.0,0.0,0,21,2,4,4,0,36-45,0-1 yrs,9K-13.9K,0,0
+1143,23,Male,Single,Sales,Sales Executive,1,Travel_Rarely,No,2981.0,4.0,1,4,3,3,3,0,18-25,2-4 yrs,Under 3K,0,0
+1144,38,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,10331.0,4.0,1,17,3,1,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+1145,32,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3640.0,3.0,3,6,3,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1146,41,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,4658.0,3.0,0,9,1,2,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1147,48,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,5529.0,1.0,0,27,1,2,3,0,46-55,0-1 yrs,3K-5.9K,0,0
+1148,37,Male,Single,Research & Development,Laboratory Technician,1,Non-Travel,No,3635.0,7.0,2,7,4,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1149,38,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2907.0,11.0,1,16,4,3,3,1,36-45,10-19 yrs,Under 3K,0,0
+1150,44,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,3446.0,0.0,0,23,3,4,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+1151,47,Male,Married,Research & Development,Research Scientist,1,Non-Travel,No,3309.0,3.0,3,19,2,3,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+1152,28,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,5654.0,0.0,0,3,2,1,4,1,26-35,0-1 yrs,3K-5.9K,0,0
+1153,37,Female,Married,Research & Development,Manager,3,Travel_Frequently,Yes,11001.0,9.0,5,9,1,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1154,36,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,3918.0,9.0,4,9,1,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1155,36,Male,Divorced,Sales,Sales Executive,1,Travel_Rarely,Yes,3056.0,5.0,5,5,3,2,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+1156,44,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2785.0,1.0,1,22,1,1,3,1,36-45,0-1 yrs,Under 3K,0,0
+1157,35,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2577.0,11.0,8,15,3,2,4,0,26-35,10-19 yrs,Under 3K,0,0
+1158,46,Female,Single,Human Resources,Human Resources,1,Travel_Frequently,No,2606.0,0.0,0,16,2,3,3,0,46-55,0-1 yrs,Under 3K,0,0
+1159,46,Female,Divorced,Sales,Sales Executive,4,Travel_Rarely,Yes,19999.0,5.0,4,11,1,1,3,0,46-55,5-9 yrs,14K+,0,0
+1160,35,Female,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,7237.0,3.0,1,9,1,1,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+1161,38,Female,Single,Research & Development,Laboratory Technician,2,Travel_Frequently,No,5122.0,4.0,2,8,1,3,3,1,36-45,2-4 yrs,3K-5.9K,0,0
+1162,42,Male,Married,Human Resources,Human Resources,2,Travel_Rarely,No,4844.0,2.0,0,13,4,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1163,31,Female,Divorced,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,10816.0,6.0,4,10,1,3,4,0,26-35,5-9 yrs,9K-13.9K,0,0
+1164,47,Female,Single,Research & Development,Research Scientist,2,Travel_Frequently,No,5259.0,12.0,1,21,1,4,3,0,46-55,10-19 yrs,3K-5.9K,0,0
+1165,41,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,8676.0,2.0,1,13,4,3,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+1166,27,Female,Divorced,Sales,Sales Executive,1,Travel_Frequently,No,2946.0,2.0,0,2,3,1,3,0,26-35,2-4 yrs,Under 3K,0,0
+1167,28,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3056.0,4.0,0,4,3,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1168,51,Male,Married,Research & Development,Research Director,5,Travel_Rarely,Yes,19399.0,16.0,1,28,3,1,4,0,46-55,10-19 yrs,14K+,0,0
+1169,43,Male,Divorced,Research & Development,Healthcare Representative,2,Travel_Rarely,No,6399.0,0.0,0,19,1,2,4,0,36-45,0-1 yrs,6K-8.9K,0,0
+1170,38,Male,Divorced,Research & Development,Healthcare Representative,2,Non-Travel,Yes,6597.0,9.0,0,15,4,4,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1171,26,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2449.0,1.0,1,7,1,1,4,1,26-35,0-1 yrs,Under 3K,0,0
+1172,47,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,11145.0,8.0,2,23,1,4,3,0,46-55,5-9 yrs,9K-13.9K,0,0
+1173,36,Female,Married,Research & Development,Research Scientist,2,Non-Travel,No,4491.0,5.0,5,5,1,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1174,34,Male,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,13763.0,8.0,5,8,3,3,4,0,26-35,5-9 yrs,9K-13.9K,0,0
+1175,42,Male,Single,Sales,Sales Executive,3,Travel_Rarely,No,11766.0,3.0,2,20,1,1,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+1176,43,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,9039.0,6.0,1,17,1,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1177,41,Male,Married,Research & Development,Research Scientist,2,Non-Travel,No,5267.0,3.0,1,9,2,4,4,0,36-45,2-4 yrs,3K-5.9K,0,0
+1178,23,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,Yes,5815.0,4.0,1,4,3,1,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+1179,60,Male,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,No,7269.0,4.0,1,18,2,3,3,0,56+,2-4 yrs,6K-8.9K,0,0
+1180,33,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,No,9695.0,2.0,0,8,2,4,3,0,26-35,2-4 yrs,9K-13.9K,0,0
+1181,40,Male,Single,Research & Development,Healthcare Representative,2,Travel_Frequently,Yes,4149.0,7.0,2,7,3,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1182,35,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4329.0,7.0,0,7,2,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1183,31,Female,Married,Research & Development,Manager,4,Non-Travel,No,19999.0,4.0,1,4,3,1,3,0,26-35,2-4 yrs,14K+,0,0
+1184,26,Female,Divorced,Sales,Sales Executive,3,Travel_Frequently,No,8565.0,5.0,0,5,1,4,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+1185,46,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,5055.0,3.0,3,13,3,2,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+1186,38,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,5800.0,14.0,0,14,2,3,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+1187,48,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,10413.0,7.0,1,10,3,1,4,0,46-55,5-9 yrs,9K-13.9K,0,0
+1188,37,Male,Single,Sales,Manager,3,Travel_Frequently,No,10019.0,2.0,0,15,1,4,4,0,36-45,2-4 yrs,9K-13.9K,0,0
+1189,35,Female,Married,Human Resources,Human Resources,2,Travel_Rarely,No,4383.0,5.0,0,6,1,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1190,27,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,5542.0,4.0,4,4,3,1,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+1191,35,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,5249.0,4.0,0,13,2,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1192,42,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2091.0,9.0,4,22,1,1,3,0,36-45,5-9 yrs,Under 3K,0,0
+1193,31,Male,Married,Research & Development,Manufacturing Director,2,Travel_Rarely,No,4658.0,5.0,3,5,2,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1194,32,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2431.0,5.0,5,5,2,4,3,1,26-35,5-9 yrs,Under 3K,0,0
+1195,31,Female,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,No,10091.0,9.0,0,9,2,4,4,0,26-35,5-9 yrs,9K-13.9K,0,0
+1196,34,Female,Married,Human Resources,Human Resources,3,Travel_Frequently,No,5932.0,5.0,3,5,2,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1197,32,Male,Single,Research & Development,Research Scientist,3,Travel_Rarely,Yes,8117.0,5.0,3,5,2,2,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+1198,33,Male,Married,Research & Development,Research Director,5,Travel_Rarely,Yes,19999.0,5.0,5,7,3,4,3,0,26-35,5-9 yrs,14K+,0,0
+1199,26,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,5552.0,3.0,2,3,3,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1200,36,Female,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,No,13175.0,2.0,2,16,3,1,3,1,36-45,2-4 yrs,9K-13.9K,0,0
+1201,36,Male,Single,Research & Development,Healthcare Representative,1,Travel_Rarely,Yes,2423.0,5.0,1,9,3,2,4,0,36-45,5-9 yrs,Under 3K,0,0
+1202,41,Male,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,11966.0,11.0,0,13,4,3,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+1203,50,Male,Married,Research & Development,Research Director,5,Travel_Rarely,Yes,19999.0,5.0,2,31,3,2,3,0,46-55,5-9 yrs,14K+,0,0
+1204,21,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3178.0,1.0,1,1,3,3,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+1205,28,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,4052.0,7.0,1,7,1,3,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+1206,23,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,4609.0,1.0,1,3,1,2,3,1,18-25,0-1 yrs,3K-5.9K,0,0
+1207,43,Male,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,No,5622.0,5.0,0,21,2,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1208,41,Male,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,6813.0,4.0,1,19,3,2,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+1209,41,Female,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,No,9845.0,7.0,1,7,4,2,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1210,34,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2490.0,3.0,0,9,2,4,3,0,26-35,2-4 yrs,Under 3K,0,0
+1211,30,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2588.0,4.0,4,10,1,4,3,0,26-35,2-4 yrs,Under 3K,0,0
+1212,39,Male,Single,Sales,Sales Executive,1,Travel_Rarely,Yes,3429.0,18.0,4,18,2,4,3,1,36-45,10-19 yrs,3K-5.9K,0,0
+1213,40,Male,Single,Research & Development,Research Director,5,Travel_Rarely,No,13772.0,8.0,0,15,4,3,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1214,35,Male,Married,Research & Development,Research Scientist,2,Non-Travel,No,5901.0,3.0,3,12,3,2,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+1215,36,Male,Single,Research & Development,Manufacturing Director,4,Travel_Rarely,No,12722.0,7.0,0,7,3,2,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1216,36,Female,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,No,6369.0,5.0,1,7,4,4,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1217,35,Female,Divorced,Sales,Sales Executive,3,Travel_Rarely,Yes,9672.0,4.0,1,11,1,3,3,0,26-35,2-4 yrs,9K-13.9K,0,0
+1218,35,Female,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,2602.0,1.0,1,11,3,2,3,1,26-35,0-1 yrs,Under 3K,0,0
+1219,37,Male,Single,Research & Development,Research Director,5,Travel_Rarely,No,18005.0,9.0,0,9,1,4,3,0,36-45,5-9 yrs,14K+,0,0
+1220,33,Male,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,No,4861.0,6.0,1,12,3,2,4,1,26-35,5-9 yrs,3K-5.9K,0,0
+1221,52,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,Yes,5084.0,4.0,1,11,2,1,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+1222,31,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,5354.0,1.0,1,7,2,3,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+1223,38,Male,Divorced,Sales,Sales Representative,1,Travel_Frequently,No,2229.0,4.0,0,15,1,2,3,1,36-45,2-4 yrs,Under 3K,0,0
+1224,39,Male,Divorced,Human Resources,Human Resources,1,Travel_Frequently,Yes,2222.0,0.0,0,18,3,1,3,0,36-45,0-1 yrs,Under 3K,0,0
+1225,32,Female,Single,Sales,Sales Executive,1,Travel_Rarely,Yes,3142.0,5.0,1,9,3,2,3,1,26-35,5-9 yrs,3K-5.9K,0,0
+1226,38,Female,Married,Human Resources,Human Resources,2,Travel_Rarely,Yes,4414.0,13.0,1,16,2,2,4,0,36-45,10-19 yrs,3K-5.9K,0,0
+1227,31,Male,Single,Research & Development,Manufacturing Director,2,Travel_Rarely,Yes,5877.0,6.0,2,6,4,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1228,41,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,4863.0,1.0,1,19,2,4,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+1229,36,Female,Married,Research & Development,Manufacturing Director,2,Non-Travel,No,5184.0,5.0,0,17,4,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1230,29,Male,Single,Research & Development,Research Director,4,Non-Travel,No,15536.0,4.0,0,8,4,4,3,0,26-35,2-4 yrs,14K+,0,0
+1231,40,Female,Divorced,Research & Development,Manufacturing Director,3,Travel_Frequently,No,12487.0,2.0,2,11,2,2,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+1232,33,Female,Divorced,Research & Development,Research Scientist,3,Non-Travel,Yes,6355.0,8.0,0,8,2,4,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+1233,27,Male,Married,Sales,Sales Executive,2,Travel_Frequently,No,8091.0,6.0,1,6,4,2,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+1234,37,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3709.0,2.0,1,9,4,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1235,36,Female,Married,Research & Development,Research Director,5,Travel_Rarely,No,19482.0,3.0,0,16,1,2,3,0,36-45,2-4 yrs,14K+,0,0
+1236,39,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3346.0,5.0,1,12,3,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1237,52,Male,Single,Research & Development,Manager,5,Travel_Rarely,Yes,18746.0,5.0,0,30,3,2,3,0,46-55,5-9 yrs,14K+,0,0
+1238,31,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,3472.0,4.0,4,4,4,3,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1239,40,Female,Single,Sales,Sales Representative,1,Travel_Frequently,No,2619.0,5.0,1,10,4,3,3,0,36-45,5-9 yrs,Under 3K,0,0
+1240,25,Female,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,No,7284.0,2.0,2,2,4,2,3,0,18-25,2-4 yrs,6K-8.9K,0,0
+1241,33,Female,Single,Sales,Sales Executive,2,Travel_Rarely,No,5055.0,9.0,0,9,4,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1242,44,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,Yes,6017.0,2.0,1,18,1,2,4,1,36-45,2-4 yrs,6K-8.9K,0,0
+1243,33,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2213.0,7.0,2,11,1,2,3,1,26-35,5-9 yrs,Under 3K,0,0
+1244,37,Male,Single,Research & Development,Research Scientist,1,Travel_Frequently,No,3160.0,6.0,0,6,1,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1245,37,Female,Single,Human Resources,Human Resources,2,Travel_Rarely,Yes,6458.0,7.0,0,16,4,2,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1246,42,Female,Married,Research & Development,Manager,4,Travel_Rarely,No,16352.0,8.0,1,21,2,4,3,0,36-45,5-9 yrs,14K+,0,0
+1247,27,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,5317.0,8.0,0,8,4,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1248,35,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2516.0,1.0,1,14,1,3,3,0,26-35,0-1 yrs,Under 3K,0,0
+1249,46,Male,Married,Research & Development,Research Scientist,1,Travel_Frequently,Yes,2722.0,9.0,2,23,1,1,3,0,46-55,5-9 yrs,Under 3K,0,0
+1250,43,Female,Married,Research & Development,Research Director,5,Travel_Rarely,Yes,16491.0,3.0,0,17,1,1,3,0,36-45,2-4 yrs,14K+,0,0
+1251,36,Female,Married,Research & Development,Healthcare Representative,1,Travel_Rarely,Yes,2844.0,3.0,3,5,2,2,4,0,36-45,2-4 yrs,Under 3K,0,0
+1252,27,Female,Single,Sales,Sales Executive,2,Travel_Rarely,No,10062.0,7.0,0,7,4,1,3,0,26-35,5-9 yrs,9K-13.9K,1,0
+1253,47,Male,Married,Sales,Sales Representative,2,Travel_Rarely,No,4628.0,3.0,1,23,4,3,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+1254,37,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2965.0,0.0,0,12,1,2,3,0,36-45,0-1 yrs,Under 3K,0,0
+1255,35,Female,Divorced,Research & Development,Manager,4,Travel_Rarely,No,18426.0,1.0,0,11,4,1,3,0,26-35,0-1 yrs,14K+,0,0
+1256,42,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,3668.0,7.0,1,7,1,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1257,40,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,3854.0,7.0,4,9,3,2,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1258,35,Female,Single,Sales,Sales Executive,2,Travel_Rarely,Yes,5772.0,5.0,1,16,3,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1259,23,Female,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,No,6503.0,1.0,1,1,2,3,3,0,18-25,0-1 yrs,6K-8.9K,0,0
+1260,34,Male,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,No,7210.0,2.0,2,15,1,1,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+1261,27,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,1804.0,4.0,4,5,3,3,3,0,26-35,2-4 yrs,Under 3K,0,0
+1262,32,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,5392.0,1.0,1,5,1,2,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+1263,32,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2448.0,2.0,2,4,4,1,3,0,26-35,2-4 yrs,Under 3K,0,0
+1264,30,Male,Married,Research & Development,Laboratory Technician,1,Non-Travel,Yes,2653.0,5.0,5,5,1,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+1265,43,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,5302.0,11.0,0,11,2,3,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+1266,31,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3028.0,6.0,1,6,3,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1267,43,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,6450.0,10.0,1,24,4,1,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+1268,39,Female,Married,Sales,Sales Executive,1,Travel_Frequently,Yes,2298.0,8.0,7,15,2,1,3,0,36-45,5-9 yrs,Under 3K,0,0
+1269,36,Male,Married,Human Resources,Human Resources,1,Non-Travel,Yes,2899.0,5.0,4,12,2,1,3,0,36-45,5-9 yrs,Under 3K,0,0
+1270,30,Female,Married,Sales,Sales Representative,1,Travel_Rarely,Yes,3513.0,6.0,1,6,1,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1271,53,Male,Single,Sales,Sales Executive,2,Travel_Rarely,No,5101.0,7.0,1,18,2,1,3,0,46-55,5-9 yrs,3K-5.9K,0,0
+1272,49,Female,Married,Research & Development,Healthcare Representative,2,Travel_Frequently,Yes,5927.0,3.0,2,10,4,3,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+1273,34,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,5459.0,6.0,4,8,3,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1274,26,Male,Single,Research & Development,Laboratory Technician,1,Travel_Frequently,Yes,2601.0,3.0,2,3,4,1,3,1,26-35,2-4 yrs,Under 3K,0,0
+1275,29,Male,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,4661.0,1.0,1,7,2,4,3,1,26-35,0-1 yrs,3K-5.9K,0,0
+1276,39,Male,Married,Research & Development,Manager,5,Travel_Rarely,No,14408.0,1.0,1,8,4,3,3,0,36-45,0-1 yrs,14K+,0,0
+1277,36,Male,Single,Research & Development,Manager,2,Travel_Rarely,Yes,7260.0,3.0,0,15,2,3,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+1278,27,Male,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,No,5552.0,7.0,2,8,1,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1279,39,Female,Married,Sales,Sales Representative,1,Travel_Rarely,No,3219.0,3.0,0,19,4,4,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1280,40,Male,Single,Research & Development,Research Director,3,Travel_Rarely,No,6497.0,4.0,0,14,4,3,4,1,36-45,2-4 yrs,6K-8.9K,0,0
+1281,22,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,1716.0,0.0,0,3,3,2,4,0,18-25,0-1 yrs,Under 3K,0,0
+1282,31,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,6422.0,5.0,2,6,3,4,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+1283,50,Male,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,5911.0,8.0,1,9,2,4,4,0,46-55,5-9 yrs,3K-5.9K,0,0
+1284,44,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,6788.0,8.0,1,13,4,1,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1285,29,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,5981.0,5.0,0,9,2,2,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+1286,34,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2465.0,8.0,0,15,2,1,3,0,26-35,5-9 yrs,Under 3K,0,0
+1287,41,Male,Divorced,Research & Development,Manager,4,Travel_Rarely,No,12239.0,0.0,0,19,2,3,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+1288,23,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2726.0,4.0,4,4,4,3,3,0,18-25,2-4 yrs,Under 3K,0,0
+1289,46,Male,Married,Research & Development,Research Director,4,Travel_Rarely,Yes,10860.0,6.0,2,22,3,2,3,0,46-55,5-9 yrs,9K-13.9K,0,0
+1290,39,Male,Married,Research & Development,Research Director,5,Travel_Rarely,Yes,19999.0,3.0,2,11,1,3,3,0,36-45,2-4 yrs,14K+,0,0
+1291,44,Male,Married,Sales,Manager,4,Travel_Frequently,No,17339.0,3.0,1,12,3,2,3,0,36-45,2-4 yrs,14K+,0,0
+1292,20,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,7796.0,1.0,0,1,3,3,3,0,18-25,0-1 yrs,6K-8.9K,0,0
+1293,40,Male,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,No,7949.0,5.0,0,18,4,3,4,0,36-45,5-9 yrs,6K-8.9K,0,0
+1294,43,Female,Single,Research & Development,Research Scientist,1,Travel_Frequently,No,3114.0,7.0,0,7,3,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1295,56,Female,Single,Research & Development,Research Director,5,Non-Travel,No,16889.0,4.0,2,18,2,1,3,0,56+,2-4 yrs,14K+,0,0
+1296,24,Male,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,No,5105.0,5.0,1,5,3,2,4,0,18-25,5-9 yrs,3K-5.9K,0,0
+1297,43,Male,Married,Research & Development,Research Director,4,Travel_Rarely,No,14108.0,2.0,0,13,1,1,3,0,36-45,2-4 yrs,14K+,0,0
+1298,47,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,3733.0,2.0,0,14,2,4,3,0,46-55,2-4 yrs,3K-5.9K,0,0
+1299,30,Female,Married,Research & Development,Research Scientist,2,Non-Travel,No,5556.0,4.0,3,4,2,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1300,36,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,4882.0,6.0,0,6,2,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1301,60,Male,Divorced,Research & Development,Research Director,3,Travel_Rarely,No,6793.0,1.0,1,27,4,1,3,0,56+,0-1 yrs,6K-8.9K,0,0
+1302,29,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2341.0,3.0,0,10,2,1,3,0,26-35,2-4 yrs,Under 3K,0,0
+1303,30,Female,Divorced,Research & Development,Research Scientist,3,Non-Travel,No,8126.0,7.0,1,8,1,3,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+1304,35,Female,Divorced,Research & Development,Research Scientist,1,Non-Travel,Yes,2478.0,3.0,3,15,2,1,3,0,26-35,2-4 yrs,Under 3K,0,0
+1305,30,Female,Single,Research & Development,Healthcare Representative,2,Travel_Frequently,No,6661.0,2.0,2,9,4,1,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+1306,25,Female,Single,Human Resources,Human Resources,1,Travel_Rarely,No,3630.0,2.0,1,2,4,1,3,0,18-25,2-4 yrs,3K-5.9K,0,0
+1307,44,Male,Divorced,Research & Development,Healthcare Representative,2,Non-Travel,No,4659.0,5.0,0,14,2,2,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+1308,40,Male,Single,Research & Development,Manager,4,Travel_Rarely,No,19999.0,16.0,2,16,3,4,4,0,36-45,10-19 yrs,14K+,0,0
+1309,29,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3449.0,2.0,2,5,1,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1310,50,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,5006.0,1.0,1,16,4,2,3,0,46-55,0-1 yrs,3K-5.9K,0,0
+1311,38,Male,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,10175.0,0.0,0,10,4,3,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+1312,40,Male,Divorced,Research & Development,Research Scientist,1,Travel_Frequently,No,3283.0,11.0,2,11,4,1,3,0,36-45,10-19 yrs,3K-5.9K,0,0
+1313,31,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,6225.0,12.0,0,12,3,2,3,0,26-35,10-19 yrs,6K-8.9K,0,0
+1314,35,Male,Married,Research & Development,Research Scientist,2,Travel_Frequently,Yes,5913.0,2.0,2,14,3,3,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1315,42,Male,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,No,19999.0,9.0,0,17,1,3,3,0,36-45,5-9 yrs,14K+,0,0
+1316,36,Male,Single,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,4305.0,5.0,3,17,4,1,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1317,41,Female,Divorced,Research & Development,Healthcare Representative,3,Travel_Rarely,No,8086.0,6.0,2,21,2,1,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1318,42,Male,Married,Research & Development,Research Scientist,3,Travel_Frequently,Yes,9889.0,9.0,1,22,3,1,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1319,30,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,8609.0,0.0,0,10,2,4,3,0,26-35,0-1 yrs,6K-8.9K,0,0
+1320,29,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2195.0,5.0,0,9,3,1,3,0,26-35,5-9 yrs,Under 3K,0,0
+1321,34,Male,Single,Research & Development,Healthcare Representative,4,Travel_Rarely,No,14124.0,3.0,2,5,4,2,3,0,26-35,2-4 yrs,14K+,0,0
+1322,51,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2513.0,7.0,0,13,3,4,3,0,46-55,5-9 yrs,Under 3K,0,0
+1323,40,Male,Married,Research & Development,Manager,4,Travel_Rarely,No,19999.0,4.0,0,8,1,4,3,0,36-45,2-4 yrs,14K+,0,0
+1324,55,Female,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,5557.0,7.0,2,20,2,1,3,0,46-55,5-9 yrs,3K-5.9K,0,0
+1325,36,Male,Married,Sales,Sales Executive,1,Travel_Rarely,No,2521.0,1.0,0,17,2,1,3,1,36-45,0-1 yrs,Under 3K,0,0
+1326,48,Female,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,No,11605.0,19.0,0,26,1,4,3,0,46-55,10-19 yrs,9K-13.9K,0,0
+1327,24,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2657.0,2.0,0,2,2,4,3,0,18-25,2-4 yrs,Under 3K,0,0
+1328,45,Female,Single,Research & Development,Healthcare Representative,2,Travel_Frequently,Yes,5270.0,6.0,0,21,4,2,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+1329,33,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3853.0,1.0,1,10,4,2,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+1330,35,Female,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2878.0,0.0,0,13,3,1,4,1,26-35,0-1 yrs,Under 3K,0,0
+1331,48,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2328.0,3.0,0,24,2,4,3,0,46-55,2-4 yrs,Under 3K,0,0
+1332,47,Male,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,Yes,18915.0,1.0,1,15,1,4,3,0,46-55,0-1 yrs,14K+,0,0
+1333,41,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,No,6587.0,3.0,2,14,3,3,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+1334,19,Male,Married,Sales,Sales Representative,1,Travel_Rarely,No,3956.0,0.0,0,0,4,3,3,1,18-25,0-1 yrs,3K-5.9K,0,0
+1335,33,Male,Divorced,Research & Development,Laboratory Technician,1,Non-Travel,Yes,3221.0,4.0,1,6,2,4,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+1336,34,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4015.0,2.0,2,7,2,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1337,36,Male,Married,Sales,Sales Representative,1,Travel_Frequently,Yes,3366.0,7.0,0,11,2,1,3,1,36-45,5-9 yrs,3K-5.9K,0,0
+1338,31,Female,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2875.0,1.0,1,12,2,2,3,0,26-35,0-1 yrs,Under 3K,0,0
+1339,44,Male,Married,Research & Development,Research Director,4,Travel_Rarely,No,18659.0,5.0,1,21,3,1,3,0,36-45,5-9 yrs,14K+,0,0
+1340,36,Male,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,6191.0,3.0,0,13,2,4,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+1341,34,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,8598.0,0.0,0,11,1,2,3,0,26-35,0-1 yrs,6K-8.9K,0,0
+1342,39,Female,Divorced,Research & Development,Research Scientist,3,Travel_Rarely,No,11853.0,5.0,3,11,3,3,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1343,40,Male,Divorced,Research & Development,Research Scientist,1,Travel_Frequently,Yes,2249.0,3.0,0,13,3,2,3,1,36-45,2-4 yrs,Under 3K,0,0
+1344,40,Male,Single,Research & Development,Laboratory Technician,2,Travel_Rarely,Yes,3791.0,0.0,0,17,4,3,3,1,36-45,0-1 yrs,3K-5.9K,0,0
+1345,27,Female,Married,Research & Development,Research Scientist,3,Non-Travel,Yes,6447.0,1.0,1,6,4,1,3,0,26-35,0-1 yrs,6K-8.9K,0,0
+1346,40,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2288.0,11.0,3,11,2,4,4,0,36-45,10-19 yrs,Under 3K,0,0
+1347,33,Female,Divorced,Sales,Sales Executive,3,Travel_Frequently,No,11389.0,10.0,6,11,3,2,3,0,26-35,10-19 yrs,9K-13.9K,0,0
+1348,55,Female,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,5450.0,5.0,0,21,4,4,3,0,46-55,5-9 yrs,3K-5.9K,0,0
+1349,34,Female,Married,Sales,Sales Representative,1,Travel_Rarely,No,3405.0,9.0,0,9,3,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1350,33,Male,Divorced,Research & Development,Research Scientist,1,Travel_Rarely,No,2967.0,9.0,1,9,4,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+1351,37,Male,Divorced,Research & Development,Manufacturing Director,2,Travel_Rarely,No,5797.0,5.0,1,18,1,4,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1352,46,Female,Married,Research & Development,Manufacturing Director,3,Travel_Frequently,No,9551.0,7.0,0,11,2,3,3,0,46-55,5-9 yrs,9K-13.9K,0,0
+1353,36,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3301.0,3.0,3,14,4,4,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1354,34,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,3747.0,12.0,3,12,2,4,3,0,26-35,10-19 yrs,3K-5.9K,0,0
+1355,37,Female,Married,Sales,Sales Executive,3,Travel_Rarely,Yes,9511.0,4.0,4,13,2,3,4,1,36-45,2-4 yrs,9K-13.9K,0,0
+1356,41,Male,Single,Sales,Sales Executive,1,Travel_Rarely,No,2707.0,3.0,3,11,3,2,3,0,36-45,2-4 yrs,Under 3K,0,0
+1357,31,Female,Single,Research & Development,Manufacturing Director,3,Non-Travel,No,14356.0,2.0,2,6,4,3,3,0,26-35,2-4 yrs,14K+,0,0
+1358,38,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,9846.0,4.0,0,9,3,1,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+1359,45,Male,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,11689.0,0.0,0,24,4,2,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+1360,40,Male,Married,Sales,Sales Executive,1,Travel_Rarely,No,2262.0,5.0,1,7,2,1,3,0,36-45,5-9 yrs,Under 3K,0,0
+1361,43,Male,Divorced,Sales,Sales Representative,2,Non-Travel,No,4870.0,5.0,2,15,3,3,3,0,36-45,5-9 yrs,3K-5.9K,0,0
+1362,40,Male,Single,Sales,Sales Executive,2,Travel_Rarely,Yes,4224.0,1.0,1,7,4,1,4,1,36-45,0-1 yrs,3K-5.9K,0,0
+1363,34,Female,Married,Sales,Manager,4,Travel_Rarely,Yes,10994.0,3.0,0,13,2,1,4,0,26-35,2-4 yrs,9K-13.9K,0,0
+1364,32,Male,Single,Sales,Sales Representative,1,Travel_Frequently,No,2284.0,2.0,2,9,2,4,3,1,26-35,2-4 yrs,Under 3K,0,0
+1365,48,Male,Single,Research & Development,Research Scientist,3,Travel_Rarely,No,10300.0,12.0,2,12,2,1,3,0,46-55,10-19 yrs,9K-13.9K,0,0
+1366,30,Male,Divorced,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,5235.0,4.0,0,4,3,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1367,31,Female,Married,Research & Development,Manufacturing Director,2,Travel_Rarely,No,3339.0,1.0,0,8,1,1,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+1368,34,Male,Single,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2969.0,7.0,3,15,2,1,3,1,26-35,5-9 yrs,Under 3K,0,0
+1369,33,Female,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,13603.0,1.0,0,7,2,3,3,0,26-35,0-1 yrs,9K-13.9K,0,0
+1370,59,Female,Married,Research & Development,Manager,5,Travel_Rarely,No,19989.0,2.0,2,18,2,4,3,0,56+,2-4 yrs,14K+,0,0
+1371,33,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,3160.0,2.0,1,10,1,1,3,1,26-35,2-4 yrs,3K-5.9K,0,0
+1372,37,Female,Married,Sales,Sales Executive,3,Travel_Rarely,No,15090.0,3.0,2,12,4,4,3,0,36-45,2-4 yrs,14K+,0,0
+1373,24,Female,Married,Sales,Sales Executive,3,Travel_Rarely,No,11509.0,2.0,0,2,1,3,3,0,18-25,2-4 yrs,9K-13.9K,0,0
+1374,31,Male,Single,Research & Development,Healthcare Representative,2,Non-Travel,No,4199.0,3.0,3,10,3,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1375,49,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,9333.0,13.0,1,27,2,4,3,0,46-55,10-19 yrs,9K-13.9K,0,0
+1376,30,Female,Married,Research & Development,Research Scientist,1,Travel_Rarely,No,2732.0,3.0,0,10,2,2,3,0,26-35,2-4 yrs,Under 3K,0,0
+1377,38,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,3354.0,9.0,1,9,1,2,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+1378,35,Female,Single,Sales,Sales Executive,1,Travel_Rarely,No,1969.0,5.0,0,10,1,2,3,1,26-35,5-9 yrs,Under 3K,0,0
+1379,27,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4107.0,7.0,4,7,4,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1380,57,Male,Divorced,Sales,Sales Executive,3,Travel_Rarely,No,8616.0,8.0,5,20,4,3,4,0,56+,5-9 yrs,6K-8.9K,0,0
+1381,37,Male,Married,Research & Development,Laboratory Technician,1,Travel_Frequently,No,2440.0,7.0,2,14,1,3,3,0,36-45,5-9 yrs,Under 3K,0,0
+1382,52,Female,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,No,14472.0,5.0,3,20,3,4,3,0,46-55,5-9 yrs,14K+,0,0
+1383,43,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,4035.0,0.0,0,24,2,4,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+1384,18,Female,Single,Sales,Sales Representative,1,Non-Travel,No,2899.0,0.0,0,0,4,4,4,1,18-25,0-1 yrs,Under 3K,0,0
+1385,33,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,3272.0,4.0,1,8,2,3,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1386,39,Female,Divorced,Sales,Sales Executive,2,Travel_Frequently,No,5134.0,5.0,0,14,3,3,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+1387,33,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,9931.0,8.0,7,8,2,1,3,0,26-35,5-9 yrs,9K-13.9K,0,0
+1388,54,Female,Married,Research & Development,Research Director,5,Travel_Frequently,Yes,19999.0,9.0,4,22,2,3,3,0,46-55,5-9 yrs,14K+,0,0
+1389,40,Female,Married,Research & Development,Research Scientist,2,Travel_Frequently,No,4077.0,1.0,0,16,4,4,3,0,36-45,0-1 yrs,3K-5.9K,0,0
+1390,35,Male,Single,Human Resources,Manager,3,Travel_Rarely,No,6575.0,4.0,4,11,2,1,3,0,26-35,2-4 yrs,6K-8.9K,0,0
+1391,29,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,3141.0,2.0,2,5,4,4,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+1392,32,Female,Single,Sales,Sales Executive,2,Travel_Rarely,No,5431.0,0.0,0,9,1,4,3,0,26-35,0-1 yrs,3K-5.9K,0,0
+1393,34,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2445.0,9.0,3,11,3,3,3,0,26-35,5-9 yrs,Under 3K,0,0
+1394,60,Female,Single,Sales,Sales Executive,3,Travel_Rarely,No,6824.0,11.0,0,18,3,3,3,0,56+,10-19 yrs,6K-8.9K,0,0
+1395,32,Male,Married,Sales,Sales Executive,2,Non-Travel,Yes,4414.0,3.0,0,5,2,4,4,1,26-35,2-4 yrs,3K-5.9K,0,0
+1396,33,Male,Married,Research & Development,Research Scientist,1,Travel_Rarely,Yes,2424.0,7.0,3,7,2,2,3,1,26-35,5-9 yrs,Under 3K,0,0
+1397,38,Male,Married,Sales,Sales Representative,1,Travel_Rarely,Yes,2562.0,2.0,1,17,1,2,4,1,36-45,2-4 yrs,Under 3K,0,0
+1398,32,Male,Single,Research & Development,Research Scientist,1,Travel_Frequently,No,2714.0,2.0,0,7,4,2,3,1,26-35,2-4 yrs,Under 3K,0,0
+1399,20,Male,Single,Research & Development,Manufacturing Director,2,Travel_Rarely,No,6660.0,1.0,1,1,1,4,3,1,18-25,0-1 yrs,6K-8.9K,0,0
+1400,47,Female,Married,Research & Development,Research Scientist,2,Travel_Rarely,No,6232.0,5.0,5,23,2,2,3,0,46-55,5-9 yrs,6K-8.9K,0,0
+1401,48,Female,Single,Research & Development,Manufacturing Director,3,Travel_Rarely,Yes,8312.0,0.0,0,24,4,3,3,1,46-55,0-1 yrs,6K-8.9K,0,0
+1402,33,Female,Single,Research & Development,Manufacturing Director,3,Non-Travel,No,15775.0,4.0,2,4,4,1,3,0,26-35,2-4 yrs,14K+,1,0
+1403,29,Male,Single,Research & Development,Manufacturing Director,2,Travel_Rarely,No,5215.0,4.0,3,7,4,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1404,38,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,3715.0,2.0,0,8,4,3,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1405,39,Male,Married,Sales,Sales Executive,3,Travel_Rarely,No,9258.0,8.0,1,16,1,1,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1406,26,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2529.0,5.0,2,5,1,4,3,0,26-35,5-9 yrs,Under 3K,0,0
+1407,29,Female,Married,Research & Development,Research Scientist,1,Travel_Frequently,No,4100.0,4.0,4,10,2,3,4,0,26-35,2-4 yrs,3K-5.9K,0,0
+1408,37,Male,Married,Human Resources,Human Resources,3,Travel_Rarely,No,13719.0,5.0,0,5,2,4,3,0,36-45,5-9 yrs,9K-13.9K,0,0
+1409,54,Male,Single,Research & Development,Manager,4,Travel_Rarely,No,11220.0,9.0,0,22,3,4,4,0,46-55,5-9 yrs,9K-13.9K,0,0
+1410,40,Female,Divorced,Sales,Sales Executive,2,Travel_Rarely,Yes,5465.0,3.0,1,11,1,3,4,1,36-45,2-4 yrs,3K-5.9K,0,0
+1411,40,Male,Married,Research & Development,Manager,5,Travel_Rarely,No,15262.0,1.0,1,9,1,4,4,0,36-45,0-1 yrs,14K+,0,0
+1412,32,Female,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2662.0,11.0,1,11,3,3,3,1,26-35,10-19 yrs,Under 3K,0,0
+1413,37,Male,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,No,5434.0,3.0,1,10,3,2,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1414,28,Male,Single,Research & Development,Manager,5,Travel_Rarely,No,19317.0,6.0,2,9,3,4,3,0,26-35,5-9 yrs,14K+,0,0
+1415,38,Male,Single,Research & Development,Laboratory Technician,1,Travel_Rarely,No,2047.0,0.0,0,10,3,3,3,0,36-45,0-1 yrs,Under 3K,0,0
+1416,25,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,3212.0,0.0,0,4,3,1,3,0,18-25,0-1 yrs,3K-5.9K,0,0
+1417,21,Male,Married,Sales,Sales Executive,3,Travel_Rarely,Yes,10430.0,2.0,1,2,2,2,3,0,18-25,2-4 yrs,9K-13.9K,0,0
+1418,38,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,6920.0,9.0,1,18,1,2,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1419,37,Female,Married,Research & Development,Research Scientist,2,Non-Travel,No,4915.0,7.0,0,7,1,1,4,0,36-45,5-9 yrs,3K-5.9K,0,0
+1420,33,Female,Married,Sales,Sales Representative,1,Non-Travel,No,3648.0,5.0,0,7,1,1,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1421,43,Female,Single,Research & Development,Research Director,4,Travel_Rarely,Yes,19999.0,2.0,0,8,2,3,3,0,36-45,2-4 yrs,14K+,0,0
+1422,44,Female,Married,Sales,Sales Executive,3,Travel_Rarely,No,6578.0,11.0,0,24,3,4,3,0,36-45,10-19 yrs,6K-8.9K,0,0
+1423,38,Male,Married,Research & Development,Laboratory Technician,2,Travel_Frequently,No,6356.0,6.0,0,18,2,2,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1424,27,Male,Divorced,Sales,Sales Executive,2,Travel_Rarely,Yes,4627.0,5.0,5,5,2,1,3,1,26-35,5-9 yrs,3K-5.9K,0,0
+1425,28,Female,Divorced,Research & Development,Research Scientist,2,Travel_Frequently,No,5373.0,6.0,0,9,4,2,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1426,42,Female,Single,Research & Development,Healthcare Representative,3,Travel_Rarely,No,8590.0,8.0,6,18,2,4,3,0,36-45,5-9 yrs,6K-8.9K,0,0
+1427,26,Male,Married,Research & Development,Laboratory Technician,2,Travel_Rarely,No,4357.0,2.0,1,2,4,2,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1428,45,Female,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,Yes,9210.0,18.0,1,26,4,4,4,0,36-45,10-19 yrs,9K-13.9K,0,0
+1429,40,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,6127.0,4.0,2,14,4,2,3,0,36-45,2-4 yrs,6K-8.9K,0,0
+1430,28,Female,Single,Human Resources,Human Resources,1,Travel_Frequently,No,2128.0,4.0,0,4,1,4,3,0,26-35,2-4 yrs,Under 3K,0,0
+1431,36,Male,Married,Research & Development,Research Scientist,2,Travel_Rarely,Yes,5702.0,1.0,1,8,2,3,3,1,36-45,0-1 yrs,3K-5.9K,0,0
+1432,51,Male,Married,Research & Development,Laboratory Technician,3,Travel_Frequently,Yes,8543.0,1.0,1,11,1,1,4,1,46-55,0-1 yrs,6K-8.9K,0,0
+1433,41,Male,Married,Sales,Sales Executive,3,Travel_Frequently,No,9978.0,2.0,0,12,4,3,3,0,36-45,2-4 yrs,9K-13.9K,0,0
+1434,31,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,5142.0,1.0,0,10,3,4,3,0,26-35,0-1 yrs,3K-5.9K,1,0
+1435,23,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2532.0,4.0,1,4,1,3,3,1,18-25,2-4 yrs,Under 3K,0,0
+1436,21,Male,Divorced,Research & Development,Research Scientist,1,Travel_Frequently,No,3010.0,2.0,1,2,2,2,4,0,18-25,2-4 yrs,3K-5.9K,0,0
+1437,29,Male,Divorced,Research & Development,Manufacturing Director,3,Travel_Rarely,No,8817.0,8.0,0,10,3,4,4,0,26-35,5-9 yrs,6K-8.9K,0,0
+1438,28,Female,Single,Research & Development,Research Scientist,2,Travel_Rarely,No,4875.0,6.0,0,9,2,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1439,21,Male,Single,Research & Development,Laboratory Technician,1,Non-Travel,No,1779.0,1.0,1,1,1,4,3,1,18-25,0-1 yrs,Under 3K,0,0
+1440,35,Male,Married,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2838.0,5.0,2,12,3,3,3,1,26-35,5-9 yrs,Under 3K,0,0
+1441,42,Female,Single,Sales,Sales Executive,4,Travel_Frequently,No,13397.0,10.0,2,18,3,1,3,0,36-45,10-19 yrs,9K-13.9K,0,0
+1442,35,Female,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,5273.0,6.0,3,6,1,4,4,0,26-35,5-9 yrs,3K-5.9K,0,0
+1443,43,Female,Married,Research & Development,Research Director,5,Travel_Rarely,No,12466.0,1.0,0,22,3,2,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+1444,32,Female,Divorced,Research & Development,Research Scientist,2,Travel_Rarely,Yes,6226.0,1.0,0,12,1,4,3,1,26-35,0-1 yrs,6K-8.9K,0,0
+1445,41,Female,Divorced,Research & Development,Healthcare Representative,2,Travel_Rarely,Yes,5275.0,0.0,0,20,3,4,4,0,36-45,0-1 yrs,3K-5.9K,0,0
+1446,26,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,4668.0,5.0,3,5,4,4,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1447,24,Female,Divorced,Research & Development,Laboratory Technician,2,Travel_Rarely,No,6801.0,2.0,0,2,4,3,3,0,18-25,2-4 yrs,6K-8.9K,0,0
+1448,32,Female,Married,Research & Development,Healthcare Representative,2,Travel_Rarely,No,5467.0,4.0,4,7,1,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1449,34,Male,Married,Sales,Sales Representative,1,Travel_Rarely,No,2490.0,7.0,1,13,2,4,3,1,26-35,5-9 yrs,Under 3K,0,0
+1450,33,Female,Married,Research & Development,Laboratory Technician,2,Non-Travel,Yes,2701.0,3.0,1,7,2,3,3,0,26-35,2-4 yrs,Under 3K,0,0
+1451,32,Male,Single,Human Resources,Human Resources,1,Travel_Rarely,No,2912.0,5.0,0,8,1,3,3,0,26-35,5-9 yrs,Under 3K,0,0
+1452,42,Male,Single,Sales,Sales Representative,1,Travel_Rarely,No,2895.0,9.0,1,17,1,1,3,1,36-45,5-9 yrs,Under 3K,0,0
+1453,34,Male,Single,Research & Development,Laboratory Technician,2,Travel_Frequently,No,4956.0,6.0,0,9,3,3,3,0,26-35,5-9 yrs,3K-5.9K,0,0
+1454,47,Female,Single,Research & Development,Research Director,5,Travel_Rarely,No,19999.0,4.0,0,27,3,1,4,0,46-55,2-4 yrs,14K+,0,0
+1455,42,Male,Married,Sales,Sales Executive,2,Travel_Rarely,Yes,5236.0,4.0,1,11,4,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1456,30,Male,Divorced,Research & Development,Laboratory Technician,1,Non-Travel,No,2781.0,10.0,1,10,3,3,4,0,26-35,10-19 yrs,Under 3K,0,0
+1457,34,Female,Married,Research & Development,Manufacturing Director,3,Travel_Rarely,No,11347.0,12.0,1,12,4,4,4,0,26-35,10-19 yrs,9K-13.9K,0,0
+1458,43,Male,Married,Research & Development,Manager,4,Non-Travel,Yes,17340.0,3.0,2,24,4,4,3,0,36-45,2-4 yrs,14K+,0,0
+1459,26,Female,Married,Sales,Sales Executive,2,Travel_Rarely,No,6280.0,5.0,1,7,2,2,3,0,26-35,5-9 yrs,6K-8.9K,0,0
+1460,43,Male,Single,Sales,Sales Representative,2,Travel_Rarely,No,5253.0,1.0,0,14,3,3,3,1,36-45,0-1 yrs,3K-5.9K,0,0
+1461,24,Female,Married,Research & Development,Healthcare Representative,3,Travel_Rarely,No,10366.0,3.0,0,4,2,4,3,0,18-25,2-4 yrs,9K-13.9K,0,0
+1462,37,Female,Single,Research & Development,Research Scientist,1,Travel_Rarely,No,2878.0,0.0,0,17,3,1,3,0,36-45,0-1 yrs,Under 3K,0,0
+1463,37,Male,Married,Sales,Sales Executive,2,Travel_Rarely,No,3886.0,3.0,0,6,2,1,3,0,36-45,2-4 yrs,3K-5.9K,0,0
+1464,30,Female,Married,Research & Development,Manufacturing Director,2,Travel_Rarely,No,5446.0,2.0,2,9,2,1,3,0,26-35,2-4 yrs,3K-5.9K,0,0
+1465,43,Female,Single,Research & Development,Manufacturing Director,4,Travel_Rarely,Yes,12600.0,1.0,1,19,3,4,3,0,36-45,0-1 yrs,9K-13.9K,0,0
+1466,34,Female,Single,Research & Development,Manufacturing Director,2,Travel_Rarely,No,4702.0,11.0,3,11,3,3,3,0,26-35,10-19 yrs,3K-5.9K,0,0
+1467,53,Female,Married,Research & Development,Research Director,5,Travel_Rarely,Yes,16864.0,6.0,4,12,2,3,3,0,46-55,5-9 yrs,14K+,0,0
+1468,30,Male,Divorced,Research & Development,Laboratory Technician,1,Travel_Rarely,Yes,2377.0,1.0,1,9,3,3,4,1,26-35,0-1 yrs,Under 3K,0,0
+1469,33,Female,Married,Human Resources,Manager,4,Travel_Rarely,Yes,14472.0,1.0,1,14,2,1,3,0,26-35,0-1 yrs,14K+,0,0
+1470,36,Male,Married,Research & Development,Manufacturing Director,4,Travel_Rarely,No,19999.0,4.0,0,10,2,4,3,0,36-45,2-4 yrs,14K+,0,0

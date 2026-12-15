@@ -1,0 +1,11 @@
+{
+  "name": "Attrition Theme",
+  "dataColors": ["#2E6DA4", "#C0392B", "#B0B7BF", "#5D8AA8", "#E59866", "#7F8C8D", "#1F3A5F", "#A93226"],
+  "background": "#FFFFFF",
+  "foreground": "#2B2B2B",
+  "tableAccent": "#2E6DA4",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#2B2B2B"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#444444"}
+  }
+}

@@ -1,0 +1,55 @@
+// ============================================================================
+// measures.dax  |  Paste each measure into Power BI Desktop: Modeling > New measure
+// Table names assume the star schema loaded as: fact_attrition, dim_department, dim_job_role,
+// dim_demographics, dim_tenure_band, dim_salary_band
+// ============================================================================
+
+Headcount = COUNTROWS ( fact_attrition )
+
+Leavers = SUM ( fact_attrition[attrition_flag] )
+
+Stayers = [Headcount] - [Leavers]
+
+Attrition Rate % = DIVIDE ( [Leavers], [Headcount] )
+
+// Company-wide rate ignoring every slicer and visual filter (the dashed reference line)
+Company Attrition Rate % =
+CALCULATE ( [Attrition Rate %], REMOVEFILTERS () )
+
+Rate vs Company (pp) = ( [Attrition Rate %] - [Company Attrition Rate %] ) * 100
+
+// Edge case: single-employee or tiny groups. Blank instead of a misleading 0% / 100%
+Attrition Rate (reliable) =
+IF ( [Headcount] < 30, BLANK (), [Attrition Rate %] )
+
+Reliability Flag =
+IF ( [Headcount] < 30, "LOW SAMPLE (n<30)", "OK" )
+
+// Edge case: salary outliers. Average on the capped column so a few extreme salaries don't distort it
+Avg Monthly Income = AVERAGE ( fact_attrition[monthly_income_capped] )
+
+Avg Tenure (yrs) = AVERAGE ( fact_attrition[years_at_company] )      // blanks (missing tenure) are ignored by AVERAGE
+
+Rows Missing Tenure = SUM ( fact_attrition[tenure_missing] )
+
+Salary Outlier Rows = SUM ( fact_attrition[is_salary_outlier] )
+
+Overtime Attrition Rate % =
+CALCULATE ( [Attrition Rate %], fact_attrition[over_time] = "Yes" )
+
+No Overtime Attrition Rate % =
+CALCULATE ( [Attrition Rate %], fact_attrition[over_time] = "No" )
+
+// Dynamic title that always shows what the slicers are doing
+Selection Summary =
+"Headcount " & FORMAT ( [Headcount], "#,0" ) & "  |  Leavers " & FORMAT ( [Leavers], "#,0" )
+    & "  |  Attrition " & FORMAT ( [Attrition Rate %], "0.0%" )
+
+// Conditional-format helper: red when above company rate, blue otherwise, grey when low sample
+Bar Colour =
+SWITCH (
+    TRUE (),
+    [Headcount] < 30, "#B0B7BF",
+    [Attrition Rate %] > [Company Attrition Rate %], "#C0392B",
+    "#2E6DA4"
+)

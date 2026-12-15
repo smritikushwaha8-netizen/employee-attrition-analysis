@@ -1,0 +1,7 @@
+salary_band_key,band_label,min_income,max_income_exclusive,sort_order
+0,Unknown,,,99
+1,Under 3K,0.0,3000.0,1
+2,3K-5.9K,3000.0,6000.0,2
+3,6K-8.9K,6000.0,9000.0,3
+4,9K-13.9K,9000.0,14000.0,4
+5,14K+,14000.0,,5

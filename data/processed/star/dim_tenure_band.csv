@@ -1,0 +1,7 @@
+tenure_band_key,band_label,min_years,max_years_exclusive,sort_order
+0,Unknown,,,99
+1,0-1 yrs,0.0,2.0,1
+2,2-4 yrs,2.0,5.0,2
+3,5-9 yrs,5.0,10.0,3
+4,10-19 yrs,10.0,20.0,4
+5,20+ yrs,20.0,,5
